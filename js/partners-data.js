@@ -10,13 +10,13 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Constructora mexicana (+27 años) especializada en carreteras, puentes, viaductos y electrificación; operativa en el Perú desde 2026.',
+      es: 'Constructora mexicana (+27 años) especializada en carreteras, puentes, viaductos y electrificación; presente en el Perú desde 2026.',
       pt: 'Construtora mexicana (+27 anos) especializada em rodovias, pontes, viadutos e eletrificação; operando no Peru desde 2026.',
-      en: 'Mexican contractor (27+ yrs) specialized in highways, bridges, viaducts, and electrification; operating in Peru since 2026.'
+      en: 'Mexican contractor (27+ years) specialized in highways, bridges, viaducts, and electrification; operating in Peru since 2026.'
     },
     highlights: {
       es: ['Carreteras y viaductos', 'Puentes vehiculares', 'Electrificación vial'],
-      pt: ['Rodovias e viadutos', 'Pontes veiculares', 'Eletrificação viária'],
+      pt: ['Rodovias e viadutos', 'Pontes rodoviárias', 'Eletrificação viária'],
       en: ['Highways & viaducts', 'Vehicular bridges', 'Power & road lighting']
     },
     keyProjects: {
@@ -24,10 +24,10 @@ window.PARTNERS_DATA = [
         'Puente Vehicular Nextlalpan (Estado de México)',
         'Complejo Vial El Molinito (Tlaxcala)',
         'Viaductos y obras en el Libramiento de Manzanillo / Colima',
-        'Expansión de infraestructura vial en Perú (2026)'
+        'Expansión de infraestructura vial en el Perú (2026)'
       ],
       pt: [
-        'Ponte Veicular Nextlalpan (Estado do México)',
+        'Ponte Rodoviária Nextlalpan (Estado do México)',
         'Complexo Viário El Molinito (Tlaxcala)',
         'Viadutos e obras no Rodoanel de Manzanillo / Colima',
         'Expansão de infraestrutura viária no Peru (2026)'
@@ -52,7 +52,7 @@ window.PARTNERS_DATA = [
         src: 'assets/partners/cyel/proj-2.jpg',
         caption: {
           es: 'Construcción de puente vehicular y estructuras de concreto',
-          pt: 'Construção de ponte veicular e estruturas de concreto',
+          pt: 'Construção de ponte rodoviária e estruturas de concreto',
           en: 'Vehicular bridge and concrete superstructure construction'
         }
       },
@@ -92,7 +92,7 @@ window.PARTNERS_DATA = [
         src: 'assets/partners/cyel/proj-7.jpg',
         caption: {
           es: 'Entronque y viaducto urbano iluminado de alto flujo vehicular',
-          pt: 'Trevo e viaduto urbano iluminado de alto fluxo veicular',
+          pt: 'Trevo e viaduto urbano iluminado de alto fluxo de veículos',
           en: 'Illuminated urban highway interchange and overpass'
         }
       },
@@ -179,8 +179,8 @@ window.PARTNERS_DATA = [
       {
         src: 'assets/partners/quantum/proj-5.jpg',
         caption: {
-          es: 'Pruebas químicas de jarra (Jar Test) y control de dosificación oxidante',
-          pt: 'Ensaios químicos de jarro (Jar Test) e controle de dosagem oxidante',
+          es: 'Pruebas de jarras (Jar Test) y control de dosificación oxidante en laboratorio',
+          pt: 'Ensaios de floculação (Jar Test) e controle de dosagem oxidante',
           en: 'Water quality jar testing and oxidation dosage validation'
         }
       }
@@ -197,12 +197,12 @@ window.PARTNERS_DATA = [
     logoDarkBg: true,
     logoBg: '#0B2A3C',
     summary: {
-      es: 'Saneamiento privado desde 2000: financia, implanta y opera plantas ETA, ETE y reúso MBR sin inversión inicial del cliente.',
+      es: 'Saneamiento privado desde 2000: financia, implanta y opera plantas PTAP, PTAR y reúso MBR sin inversión inicial del cliente.',
       pt: 'Saneamento privado desde 2000: financia, implanta e opera estações ETA, ETE e reúso MBR sem CAPEX inicial do cliente.',
-      en: 'Private water utility since 2000: finances, builds, and operates ETA, ETE, and MBR water reuse plants on-site.'
+      en: 'Private water utility since 2000: finances, builds, and operates potable water, sewage treatment, and MBR water reuse plants on-site.'
     },
     highlights: {
-      es: ['Plantas de agua (ETA)', 'Reúso por membranas MBR', 'Modelo BOOT / inversión propia'],
+      es: ['Plantas de agua (PTAP)', 'Reúso por membranas MBR', 'Modelo BOOT / inversión propia'],
       pt: ['Estações de água (ETA)', 'Reúso por membranas MBR', 'Investimento próprio (on-site)'],
       en: ['Potable water plants', 'MBR water reuse', 'On-site utility financing']
     },
@@ -235,7 +235,7 @@ window.PARTNERS_DATA = [
       {
         src: 'assets/partners/general-water/proj-2.jpg',
         caption: {
-          es: 'Estación de tratamiento de aguas residuales domésticas e industriales (ETE)',
+          es: 'Planta de tratamiento de aguas residuales domésticas e industriales (PTAR)',
           pt: 'Estação de tratamento de esgotos domésticos e industriais (ETE)',
           en: 'Domestic and industrial effluent treatment station'
         }
@@ -243,7 +243,7 @@ window.PARTNERS_DATA = [
       {
         src: 'assets/partners/general-water/proj-3.jpg',
         caption: {
-          es: 'Planta de captación por pozos profundos y potabilización de agua (ETA)',
+          es: 'Planta de captación por pozos profundos y potabilización de agua (PTAP)',
           pt: 'Sistema de captação por poços profundos e tratamento de água potável (ETA)',
           en: 'Deep well extraction and potable water treatment plant'
         }
@@ -252,7 +252,7 @@ window.PARTNERS_DATA = [
         src: 'assets/partners/general-water/proj-4.jpg',
         caption: {
           es: 'Estación automatizada de tratamiento de agua potable de uso corporativo',
-          pt: 'Estação automatizada de tratamento de água potável corporativa',
+          pt: 'Estação automatizada de tratamento de água potável para uso corporativo',
           en: 'Automated potable water treatment plant for large complexes'
         }
       },
@@ -302,18 +302,18 @@ window.PARTNERS_DATA = [
     logoBg: '#000000',
     logoScale: 'tall',
     summary: {
-      es: 'Especialista en seguridad electrónica, CFTV IP, infraestructura de TI corporativa, redes Cisco/Fortinet, ciberseguridad y sistemas a medida.',
+      es: 'Especialista en seguridad electrónica, CCTV IP, infraestructura de TI corporativa, redes Cisco/Fortinet, ciberseguridad y sistemas a medida.',
       pt: 'Especialista em segurança eletrônica, CFTV IP, infraestrutura de TI corporativa, redes Cisco/Fortinet, cibersegurança e software sob medida.',
       en: 'Specialist in electronic security, IP CCTV, enterprise IT infrastructure, Cisco/Fortinet networks, cybersecurity, and custom software.'
     },
     highlights: {
-      es: ['Seguridad electrónica y CFTV', 'Infraestructura de TI', 'Redes y ciberseguridad'],
+      es: ['Seguridad electrónica y CCTV', 'Infraestructura de TI', 'Redes y ciberseguridad'],
       pt: ['Segurança eletrônica e CFTV', 'Infraestrutura de TI', 'Redes e cibersegurança'],
       en: ['Electronic security & CCTV', 'IT infrastructure', 'Networks & cybersecurity']
     },
     keyProjects: {
       es: [
-        'Proyectos de seguridad electrónica, control de acceso y monitoreo CFTV IP de alta disponibilidad',
+        'Proyectos de seguridad electrónica, control de acceso y monitoreo CCTV IP de alta disponibilidad',
         'Infraestructura de TI corporativa, redes Cisco/Fortinet, servidores y respaldo Veeam/Acronis',
         'Desarrollo de sistemas a medida y plataformas propias de gestión (Gire Mais, Agend+, ATEND+)'
       ],
@@ -332,7 +332,7 @@ window.PARTNERS_DATA = [
       {
         src: 'assets/partners/hightech/proj-2.jpg',
         caption: {
-          es: 'Seguridad electrónica, infraestructura de redes y monitoreo CFTV empresarial',
+          es: 'Seguridad electrónica, infraestructura de redes y monitoreo CCTV empresarial',
           pt: 'Segurança eletrônica, infraestrutura de redes e monitoramento CFTV corporativo',
           en: 'Electronic security, network infrastructure, and enterprise CCTV monitoring'
         }
@@ -390,9 +390,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Conglomerado peruano (1893) líder en logística portuaria (Tisur, Ransa), energía (Primax), consumo (Alicorp) y financiamiento OxI.',
-      pt: 'Conglomerado peruano (1893) líder em logística portuária (Tisur, Ransa), energia (Primax), consumo (Alicorp) e financiamento OxI.',
-      en: 'Peruvian conglomerate (1893) leading in port logistics (Tisur, Ransa), energy (Primax), consumer goods (Alicorp), and OxI financing.'
+      es: 'Conglomerado peruano (desde 1893) líder en logística portuaria (Tisur, Ransa), energía (Primax), consumo (Alicorp) y financiamiento OxI.',
+      pt: 'Conglomerado peruano (desde 1893) líder em logística portuária (Tisur, Ransa), energia (Primax), consumo (Alicorp) e financiamento OxI.',
+      en: 'Peruvian conglomerate (est. 1893) leading in port logistics (Tisur, Ransa), energy (Primax), consumer goods (Alicorp), and OxI financing.'
     },
     highlights: {
       es: ['Puertos y logística (Tisur · Ransa)', 'Consumo y agroindustria', 'Capacidad financiera OxI'],
@@ -464,7 +464,7 @@ window.PARTNERS_DATA = [
     name: 'Grupo Gloria',
     legalName: 'Grupo Gloria S.A.',
     category: 'grupos',
-    country: { es: 'Perú · Latam', pt: 'Peru · Latam', en: 'Peru · Latam' },
+    country: { es: 'Perú · Latinoamérica', pt: 'Peru · América Latina', en: 'Peru · Latin America' },
     url: 'https://www.grupogloria.com/',
     logo: 'assets/partners/grupo-gloria/logo.svg',
     logoDarkBg: false,
@@ -552,19 +552,19 @@ window.PARTNERS_DATA = [
     name: 'Grupo Breca',
     legalName: 'Grupo Breca · Perú',
     category: 'grupos',
-    country: { es: 'Perú · Latam', pt: 'Peru · Latam', en: 'Peru · Latam' },
+    country: { es: 'Perú · Latinoamérica', pt: 'Peru · América Latina', en: 'Peru · Latin America' },
     url: 'https://www.aporta.org.pe/',
     logo: 'assets/partners/grupo-breca/logo.png',
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
       es: 'Conglomerado peruano (+130 años) líder en inmobiliaria (Urbanova), hotelería (Intursa), salud (Clínica Internacional), minería y banca.',
-      pt: 'Conglomerado peruano (+130 anos) líder em imobiliário (Urbanova), hotelaria (Intursa), saúde (Clínica Internacional), mineração e finanças.',
-      en: 'Peruvian conglomerate (130+ yrs) leading in real estate (Urbanova), hospitality (Intursa), healthcare (Clínica Internacional), mining, and banking.'
+      pt: 'Conglomerado peruano (+130 anos) líder no setor imobiliário (Urbanova), hotelaria (Intursa), saúde (Clínica Internacional), mineração e finanças.',
+      en: 'Peruvian conglomerate (130+ years) leading in real estate (Urbanova), hospitality (Intursa), healthcare (Clínica Internacional), mining, and banking.'
     },
     highlights: {
       es: ['Inmobiliaria y hoteles (Urbanova)', 'Infraestructura hospitalaria', 'Minería, banca y OxI'],
-      pt: ['Imobiliário e hotéis (Urbanova)', 'Infraestrutura hospitalar', 'Mineração, banca e OxI'],
+      pt: ['Setor imobiliário e hotéis', 'Infraestrutura hospitalar', 'Mineração, bancos e OxI'],
       en: ['Real estate & hotels (Urbanova)', 'Hospital infrastructure', 'Mining, banking & OxI']
     },
     keyProjects: {
@@ -576,7 +576,7 @@ window.PARTNERS_DATA = [
       pt: [
         'Torre Begonias, The Westin Lima Hotel e shoppings La Rambla (Urbanova / Intursa)',
         'Rede hospitalar Clínica Internacional e seguradora Rímac Seguros',
-        'Operações de mineração Minsur / Marcobre e participação no BBVA Perú'
+        'Operações de mineração Minsur / Marcobre e participação no BBVA Peru'
       ],
       en: [
         'Torre Begonias, The Westin Lima Hotel, and La Rambla complexes (Urbanova / Intursa)',
@@ -613,7 +613,7 @@ window.PARTNERS_DATA = [
         src: 'assets/partners/grupo-breca/proj-4.jpg',
         caption: {
           es: 'Sede corporativa BBVA Perú en San Isidro — alianza financiera del grupo',
-          pt: 'Sede corporativa BBVA Perú em San Isidro — aliança financeira do grupo',
+          pt: 'Sede corporativa do BBVA Peru em San Isidro — braço financeiro do grupo',
           en: 'BBVA Perú corporate tower in San Isidro, Lima'
         }
       },
@@ -642,12 +642,12 @@ window.PARTNER_PROJECTS_DATA = [
     impact: { es: '+27 años · ISO 9001 / 14001 / 37001', pt: '+27 anos · ISO 9001 / 14001 / 37001', en: '27+ years · ISO 9001 / 14001 / 37001' },
     title: {
       es: 'Puente Vehicular Nextlalpan y Viaductos de Alta Capacidad',
-      pt: 'Ponte Veicular Nextlalpan e Viadutos de Alta Capacidade',
+      pt: 'Ponte Rodoviária Nextlalpan e Viadutos de Alta Capacidade',
       en: 'Nextlalpan Vehicular Bridge & High-Capacity Viaducts'
     },
     description: {
       es: 'Puentes vehiculares de gran luz y cimentaciones profundas para corredores logísticos de tráfico pesado.',
-      pt: 'Pontes veiculares de grande vão e fundações profundas para corredores logísticos pesados.',
+      pt: 'Pontes rodoviárias de grande vão e fundações profundas para corredores logísticos pesados.',
       en: 'Long-span vehicular bridges and deep foundations built for heavy-freight highway corridors.'
     }
   },
@@ -660,14 +660,14 @@ window.PARTNER_PROJECTS_DATA = [
     photoIdx: 6,
     contactTopicIdx: 0,
     location: { es: 'Tlaxcala / Colima · México', pt: 'Tlaxcala / Colima · México', en: 'Tlaxcala / Colima · Mexico' },
-    impact: { es: 'Obra vial + alumbrado y electrificación', pt: 'Obra viária + iluminação e eletrificação', en: 'Highway civil + lighting & electrification' },
+    impact: { es: 'Obra vial + alumbrado y electrificación', pt: 'Obra viária + iluminação e eletrificação', en: 'Roadworks + lighting & electrification' },
     title: {
       es: 'Complejo Vial El Molinito y Libramiento Carretero',
       pt: 'Complexo Viário El Molinito e Rodoanel Rodoviário',
       en: 'El Molinito Highway Complex & Bypass Corridors'
     },
     description: {
-      es: 'Distribuidores viales en desnivel, pavimentación asfáltica e iluminación carretera para nodos metropolitanos.',
+      es: 'Distribuidores viales a desnivel, pavimentación asfáltica e iluminación carretera para nodos metropolitanos.',
       pt: 'Trevos viários em desnível, pavimentação asfáltica e eletrificação rodoviária para eixos metropolitanos.',
       en: 'Grade-separated interchanges, asphalt paving, and road lighting for metropolitan corridors.'
     }
@@ -688,9 +688,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'POCS Advanced Oxidation for Water & Effluent Plants'
     },
     description: {
-      es: 'Tratamiento por Poli Óxido de Cloro y Silicio (POCS) para remover carga orgánica, olor y patógenos en ETAs y ETEs.',
+      es: 'Tratamiento con Poli Óxido de Cloro y Silicio (POCS) para remover carga orgánica, olor y patógenos en plantas de agua potable y efluentes (PTAP/PTAR).',
       pt: 'Tratamento com Poli Óxido de Cloro e Silício (POCS) para remover carga orgânica, odor e patógenos em ETAs e ETEs.',
-      en: 'Poly Chlorine Silicon Oxide (POCS) treatment removing organic load, odor, and pathogens in ETAs and ETEs.'
+      en: 'Poly Chlorine Silicon Oxide (POCS) treatment removing organic load, odor, and pathogens in water and wastewater plants.'
     }
   },
   {
@@ -743,15 +743,15 @@ window.PARTNER_PROJECTS_DATA = [
     photo: 'assets/partners/general-water/proj-7.jpg',
     photoIdx: 6,
     contactTopicIdx: 3,
-    location: { es: 'Aeropuertos, Malls e Industrias', pt: 'Aeroportos, Shoppings e Indústrias', en: 'Airports, Malls & Industry' },
-    impact: { es: '~140 grandes clientes · Capex propio', pt: '~140 grandes clientes · Capex próprio', en: '~140 enterprise clients · Self-funded' },
+    location: { es: 'Aeropuertos, centros comerciales e industrias', pt: 'Aeroportos, Shoppings e Indústrias', en: 'Airports, Malls & Industry' },
+    impact: { es: '~140 grandes clientes · CAPEX propio', pt: '~140 grandes clientes · CAPEX próprio', en: '~140 enterprise clients · Zero upfront CAPEX' },
     title: {
-      es: 'Plantas ETA / ETE On-Site con Inversión Propia y Autonomía Hídrica',
+      es: 'Plantas PTAP / PTAR On-Site con Inversión Propia y Autonomía Hídrica',
       pt: 'Estações ETA / ETE On-Site com Investimento Próprio e Autonomia Hídrica',
       en: 'Self-Funded On-Site Water & Sewage Utilities'
     },
     description: {
-      es: 'Financiamiento, diseño, obra y operación de ETAs y ETEs on-site bajo tarifa por metro cúbico tratado.',
+      es: 'Financiamiento, diseño, obra y operación de plantas de agua potable y efluentes (PTAP/PTAR) con tarifa por metro cúbico tratado.',
       pt: 'Financiamento, projeto, obra e operação de ETAs e ETEs on-site com pagamento apenas por m³ tratado.',
       en: 'Self-funded engineering, construction, and O&M of on-site water plants billed per treated cubic meter.'
     }
@@ -765,14 +765,14 @@ window.PARTNER_PROJECTS_DATA = [
     photoIdx: 0,
     contactTopicIdx: 3,
     location: { es: 'Brasil · Cobertura Corporativa', pt: 'Brasil · Cobertura Corporativa', en: 'Brazil · Enterprise Coverage' },
-    impact: { es: 'Seguridad electrónica + CFTV IP', pt: 'Segurança eletrônica + CFTV IP', en: 'Electronic Security + IP CCTV' },
+    impact: { es: 'Seguridad electrónica + CCTV IP', pt: 'Segurança eletrônica + CFTV IP', en: 'Electronic Security + IP CCTV' },
     title: {
-      es: 'Seguridad Electrónica, CFTV IP y Monitoreo Empresarial 24/7',
+      es: 'Seguridad Electrónica, CCTV IP y Monitoreo Empresarial 24/7',
       pt: 'Segurança Eletrônica, CFTV IP e Monitoramento Corporativo 24/7',
       en: 'Electronic Security, IP CCTV & 24/7 Enterprise Monitoring'
     },
     description: {
-      es: 'Seguridad electrónica, videovigilancia CFTV IP, control de acceso y monitoreo 24/7 para obras y sedes.',
+      es: 'Seguridad electrónica, videovigilancia CCTV IP, control de acceso y monitoreo 24/7 para obras y sedes.',
       pt: 'Segurança eletrônica, CFTV IP em alta definição, controle de acesso e monitoramento 24/7 para obras e empresas.',
       en: 'Electronic security, HD IP CCTV surveillance, access control, and 24/7 monitoring for worksites and offices.'
     }
@@ -869,7 +869,7 @@ window.PARTNER_PROJECTS_DATA = [
     photo: 'assets/partners/grupo-gloria/proj-5.jpg',
     photoIdx: 4,
     contactTopicIdx: 1,
-    location: { es: 'Perú y 6 países de América', pt: 'Peru e 6 países das Américas', en: 'Peru & 6 Latam Countries' },
+    location: { es: 'Perú y 6 países de América Latina', pt: 'Peru e mais 6 países da América Latina', en: 'Peru & 6 Latin American Countries' },
     impact: { es: '7 países · Industria y OxI', pt: '7 países · Indústria e OxI', en: '7 Countries · Industrial Scale' },
     title: {
       es: 'Complejos Industriales Soboce, Gloria, Coazúcar y Trupal',
@@ -911,8 +911,8 @@ window.PARTNER_PROJECTS_DATA = [
     photo: 'assets/partners/grupo-breca/proj-3.jpg',
     photoIdx: 2,
     contactTopicIdx: 1,
-    location: { es: 'Lima y operaciones regionales', pt: 'Lima e operações regionais', en: 'Lima & Regional Operations' },
-    impact: { es: '+130 años · Salud, Minería y Banca', pt: '+130 anos · Saúde, Mineração e Banca', en: '130+ Years · Healthcare, Mining & Banking' },
+    location: { es: 'Lima y Regiones · Perú', pt: 'Lima e Regiões · Peru', en: 'Lima & Regions · Peru' },
+    impact: { es: '+130 años · Salud, Minería y Banca', pt: '+130 anos · Saúde, Mineração e Finanças', en: '130+ Years · Healthcare, Mining & Banking' },
     title: {
       es: 'Infraestructura Hospitalaria Clínica Internacional y Respaldo Corporativo',
       pt: 'Infraestrutura Hospitalar Clínica Internacional e Solidez Corporativa',

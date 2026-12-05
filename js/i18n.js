@@ -1,8 +1,20 @@
 window.I18N_DATA = {
   es: {
     metaTitle: 'Grupo Delgado | Infraestructura, Socios Estratégicos y Obras por Impuestos en el Perú',
-    metaDescription: 'Grupo constructor con 7 socios de México, Brasil y Perú para ejecutar carreteras, agua MBR/POCS, CFTV TI, hospitales y Obras por Impuestos (Ley 29230).',
+    metaDescription: 'Grupo constructor con 7 socios de México, Brasil y el Perú para ejecutar carreteras, plantas de agua MBR y POCS, seguridad electrónica CCTV y TI, hospitales y Obras por Impuestos (Ley 29230).',
     skip: 'Ir al contenido',
+    aria: {
+      mainNav: 'Navegación principal',
+      mobileNav: 'Menú móvil',
+      footerNav: 'Enlaces del pie de página',
+      langSwitch: 'Seleccionar idioma',
+      execSummary: 'Resumen ejecutivo',
+      partnersMarquee: 'Socios y aliados estratégicos',
+      filterPartners: 'Filtrar socios',
+      filterProjects: 'Filtrar proyectos por especialidad',
+      filterGallery: 'Filtrar galería por socio',
+      oxiDiagram: 'Esquema de emisión y uso de certificados CIPRL y CIPGN'
+    },
     nav: {
       home: 'Inicio',
       group: 'El grupo',
@@ -14,14 +26,15 @@ window.I18N_DATA = {
       menuLabel: 'Menú'
     },
     hero: {
-      eyebrow: 'Infraestructura · Agua · Seguridad TI · OxI en el Perú',
+      eyebrow: 'Infraestructura · Agua · Seguridad y TI · OxI en el Perú',
       title: 'Grupo constructor y aliados para el Perú',
-      lead: 'Ecosistema de constructoras, ingeniería hídrica, CFTV/TI y grupos empresariales para licitar y ejecutar obra pública y Obras por Impuestos.',
+      lead: 'Ecosistema de constructoras, ingeniería hídrica, seguridad electrónica CCTV/TI y grupos empresariales para licitar y ejecutar obra pública y Obras por Impuestos.',
       ctaPrimary: 'Ver socios (7)',
       ctaSecondary: 'Galería de proyectos',
       scrollCue: 'Explorar resumen',
+      imgAlt: 'Torres corporativas en construcción con grúas torre',
       glassCards: [
-        ['7 Socios · 3 Países', 'Constructoras, agua, CFTV/TI y grupos de México, Brasil y Perú'],
+        ['7 Socios · 3 Países', 'Constructoras, ingeniería de agua, CCTV/TI y grupos de México, Brasil y el Perú'],
         ['310 Equipos · S/ 500M', 'Maquinaria propia, líneas de fianza y certificaciones ISO'],
         ['Ley 32069 · Ley 29230', 'Licitaciones públicas, APP, G2G y Obras por Impuestos']
       ]
@@ -33,17 +46,17 @@ window.I18N_DATA = {
       title: 'El grupo en resumen',
       lead: 'Alianza integrada de constructoras, especialistas técnicos y grupos corporativos para estructurar, financiar y ejecutar obras en el Perú.',
       rows: [
-        ['Consorcio especializado', 'Cada obra va a la socia o aliada con mayor experiencia acreditada en su especialidad', 'México · Brasil · Perú'],
-        ['Capacidad instalada', 'Flota de maquinaria propia, plantas hidráulicas, redes CFTV/TI e ISO 9001, 14001 y 45001', '310 equipos · ISO'],
-        ['Respaldo en Lima', 'Habilitación RNP, estructuración legal/fiscal, ingeniería y cartas fianza en Perú', 'S/ 500 millones'],
+        ['Consorcio especializado', 'Cada obra queda a cargo de la socia o aliada con mayor experiencia acreditada en su especialidad', 'México · Brasil · Perú'],
+        ['Capacidad instalada', 'Maquinaria propia, plantas de agua, redes de CCTV/TI y certificaciones ISO 9001, 14001 y 45001', '310 equipos · ISO'],
+        ['Respaldo en Lima', 'Inscripción en el RNP, estructuración legal y fiscal, ingeniería y cartas fianza en el Perú', 'S/ 500 millones'],
         ['Ciclo integral', 'Selección de convocatoria u OxI, armado de consorcio, ejecución y liquidación final', 'Llave en mano']
       ],
-      imgAlt: 'Estructura de acero de un edificio de seis pisos en construcción'
+      imgAlt: 'Estructura metálica de un edificio de seis pisos en construcción'
     },
     partners: {
       badge: 'Vitrina de Socios',
       title: 'Socios y aliados estratégicos',
-      lead: 'Siete líderes en ingeniería vial, tratamiento de agua, seguridad electrónica CFTV/TI y grupos empresariales peruanos.',
+      lead: 'Siete líderes en ingeniería vial, tratamiento de agua, seguridad electrónica CCTV/TI y grupos empresariales peruanos.',
       filters: {
         all: 'Todos (7)',
         infraestructura: 'Infraestructura',
@@ -60,10 +73,11 @@ window.I18N_DATA = {
       viewProfile: 'Ver resumen',
       visitSite: 'Sitio oficial',
       photosCount: '{n} fotos',
+      photoLabel: 'Foto',
       prevPhoto: 'Foto anterior',
       nextPhoto: 'Siguiente foto',
       galleryTitle: 'Galería fotográfica completa',
-      galleryLead: 'Explore las 43 fotografías reales de carreteras, plantas de agua, CFTV/TI y complejos corporativos de nuestros socios.',
+      galleryLead: 'Explore las 43 fotografías reales de carreteras, plantas de agua, CCTV/TI y complejos corporativos de nuestros socios.',
       galleryAll: 'Todos (43)',
       galleryBannerTitle: 'Galería de proyectos y 43 fotos reales',
       galleryBannerLead: 'Explore los 14 casos destacados y todo el acervo fotográfico en la pestaña exclusiva de galería.',
@@ -78,12 +92,12 @@ window.I18N_DATA = {
     projectsShowcase: {
       badge: '14 Casos Destacados',
       title: 'Proyectos ejecutados por nuestros socios',
-      lead: 'Soluciones reales en carreteras, tratamiento y reúso de agua, CFTV/TI, puertos, cemento y complejos corporativos.',
+      lead: 'Soluciones reales en carreteras, tratamiento y reúso de agua, CCTV e infraestructura de TI, puertos, cemento y complejos corporativos.',
       filters: {
         all: 'Todos (14)',
         vial: 'Carreteras y Puentes',
         agua: 'Agua y Saneamiento',
-        ti: 'CFTV y Infraestructura TI',
+        ti: 'CCTV e Infraestructura de TI',
         industria: 'Puertos, Cemento y Salud'
       },
       ctaSimilar: 'Solicitar proyecto similar',
@@ -92,12 +106,13 @@ window.I18N_DATA = {
     },
     galleryPage: {
       metaTitle: 'Galería de Proyectos y Casos (43 Fotos) | Grupo Delgado Perú',
-      metaDescription: 'Explore 14 estudios de caso y 43 fotografías reales de carreteras (CYEL), agua MBR/POCS (Quantum, General Water), CFTV/TI (HighTech) y grupos Romero, Gloria y Breca.',
+      metaDescription: 'Explore 14 estudios de caso y 43 fotografías reales de carreteras (CYEL), agua MBR y POCS (Quantum, General Water), CCTV/TI (HighTech) y grupos Romero, Gloria y Breca.',
       breadcrumbHome: 'Inicio',
       breadcrumbCurrent: 'Galería de Proyectos',
       eyebrow: 'Expositor Visual · 7 Socios · 43 Fotografías',
       title: 'Galería de proyectos y casos comprobados',
       lead: 'Portafolio fotográfico y técnico de las obras ejecutadas por nuestros socios, listo para licitar o replicar vía Obras por Impuestos en el Perú.',
+      heroImgAlt: 'Construcción de puentes y viaductos de gran escala',
       pills: ['14 Casos Destacados', '43 Fotografías', '7 Socios'],
       ctaCases: 'Ver 14 casos',
       ctaPhotos: 'Ver 43 fotos',
@@ -105,7 +120,7 @@ window.I18N_DATA = {
     },
     servicios: {
       title: 'Obras que ejecuta el grupo',
-      lead: 'Frentes de obra pública y corporativa ejecutados por la especialista correspondiente.',
+      lead: 'Frentes de obra pública y corporativa ejecutados por la empresa especialista correspondiente.',
       items: [
         {
           key: 'vias',
@@ -116,19 +131,19 @@ window.I18N_DATA = {
         {
           key: 'dren',
           title: 'Agua, drenaje y saneamiento',
-          desc: 'Plantas ETA/ETE, oxidación avanzada POCS, reúso MBR, redes y drenaje pluvial.',
-          caption: 'Obras de concreto hidráulico y plantas de tratamiento'
+          desc: 'Plantas PTAP/PTAR, oxidación avanzada POCS, reúso MBR, redes y drenaje pluvial.',
+          caption: 'Obras hidráulicas y plantas de tratamiento de agua'
         },
         {
           key: 'salud',
-          title: 'Hospitales, colegios y CFTV/TI',
-          desc: 'Edificación pública de salud y educación equipada con seguridad electrónica CFTV y redes TI.',
-          caption: 'Edificación pública con estándares sísmicos y equipamiento TI'
+          title: 'Hospitales, colegios y CCTV/TI',
+          desc: 'Edificaciones públicas de salud y educación equipadas con seguridad electrónica, CCTV y redes de TI.',
+          caption: 'Edificación pública con estándares sísmicos, seguridad electrónica y redes de TI'
         },
         {
           key: 'rio',
           title: 'Obras fluviales',
-          desc: 'Dragado, embarcaderos, defensas ribereñas y protección ante crecidas y El Niño.',
+          desc: 'Dragado, embarcaderos, defensas ribereñas y protección frente a crecidas y El Niño.',
           caption: 'Dragado fluvial y defensas ribereñas'
         },
         {
@@ -144,16 +159,16 @@ window.I18N_DATA = {
       lead: 'Participamos bajo la Ley N.º 32069 de Contrataciones Públicas y los mecanismos privados vigentes en el Perú.',
       cards: [
         ['Licitación Pública', 'Obras de gran y mediana escala en consorcio sumando experiencia internacional acreditada.', 'Ley 32069'],
-        ['Obras por Impuestos', 'Financiamiento privado contra impuesto a la renta mediante certificados CIPRL y CIPGN.', 'Ley 29230 · D.U. 010'],
+        ['Obras por Impuestos', 'Financiamiento privado contra el impuesto a la renta mediante certificados CIPRL y CIPGN.', 'Ley 29230 · D.U. 010'],
         ['APP y Concesiones', 'Concesiones viales, plantas de tratamiento y equipamiento con operación a largo plazo.', 'Régimen APP'],
         ['G2G y Reactivación', 'Convenios Gobierno a Gobierno y culminación de saldos de obras públicas paralizadas.', 'G2G · Ley 31589']
       ],
       oxiTitle: 'Cómo funciona Obras por Impuestos (OxI)',
-      oxiLead: 'La empresa privada financia la obra con sus tributos y el grupo ejecuta bajo supervisión técnica; entre enero y setiembre de 2026 se adjudicaron S/ 9 409 millones en el Perú.¹',
+      oxiLead: 'La empresa privada financia la obra con sus tributos y el grupo la ejecuta bajo supervisión técnica; entre enero y septiembre de 2026 se adjudicaron S/ 9 409 millones en el Perú.¹',
       oxiRows: [
-        ['Pago directo al ejecutor', 'La financista paga por valorización aprobada sin esperar ciclo presupuestario público', 'Ley 29230'],
+        ['Pago directo al ejecutor', 'La financista paga por valorización aprobada sin esperar el ciclo presupuestario público', 'Ley 29230'],
         ['Certificados CIPRL / CIPGN', 'El Tesoro emite certificados electrónicos negociables por cada avance aprobado', 'CIPRL · CIPGN'],
-        ['Hasta 80 % de tributos', 'Compensables en Renta, IGV, ISC e ITAN para empresas financistas', 'D.S. 038-2026-EF']
+        ['Hasta el 80 % de tributos', 'Compensables en Renta, IGV, ISC e ITAN para empresas financistas', 'D.S. 038-2026-EF']
       ],
       diagram: {
         root: 'CIPRL · CIPGN',
@@ -171,23 +186,23 @@ window.I18N_DATA = {
       items: [
         ['¿Una constructora extranjera puede contratar con el Estado peruano?', 'Sí: requiere inscripción en el RNP, experiencia traducida al español y garantías exigidas, proceso que Grupo Delgado estructura en Lima.'],
         ['¿Cómo cobra la constructora en una Obra por Impuestos?', 'La empresa privada financista paga directamente al ejecutor por valorización aprobada y recupera el monto vía certificados CIPRL o CIPGN.'],
-        ['¿Ejecutan obras medianas además de megaproyectos?', 'Sí, desde plantas compactas de agua, postas o sistemas CFTV/TI hasta carreteras, puentes y hospitales regionales.']
+        ['¿Ejecutan obras medianas además de megaproyectos?', 'Sí, desde plantas compactas de agua, postas o sistemas CCTV/TI hasta carreteras, puentes y hospitales regionales.']
       ]
     },
     contacto: {
       title: 'Contacto directo',
       lead: 'Escriba al área correspondiente o envíe su consulta. Atención en español, portugués e inglés.',
       channels: [
-        ['Entidades públicas y PROINVERSIÓN', 'Gobiernos regionales, municipalidades y gestión OxI', 'entidades@grupodelgado.pe'],
+        ['Entidades públicas y ProInversión', 'Gobiernos regionales, municipalidades y gestión OxI', 'entidades@grupodelgado.pe'],
         ['Empresas, socios y financistas', 'Consorcios, constructoras, ingeniería, agua, TI y OxI', 'empresas@grupodelgado.pe'],
-        ['Base en Lima, Perú', 'San Isidro, Lima — Coordinación corporativa y obra', '']
+        ['Base en Lima, Perú', 'San Isidro, Lima — Coordinación corporativa y de obra', '']
       ],
       form: {
         title: 'Solicitar reunión o consorcio',
         nameLabel: 'Nombre y apellido',
         namePh: 'Ej.: Carlos Mendoza',
         orgLabel: 'Empresa o entidad',
-        orgPh: 'Constructora / Entidad / Financiadora',
+        orgPh: 'Constructora / Entidad pública / Financista',
         emailLabel: 'Correo electrónico',
         emailPh: 'nombre@empresa.com',
         topicLabel: 'Área de interés',
@@ -201,7 +216,14 @@ window.I18N_DATA = {
         msgPh: 'Indique el proyecto, especialidad o convocatoria de interés...',
         submit: 'Preparar correo de contacto',
         errRequired: 'Complete todos los campos obligatorios con un correo válido.',
-        successMsg: 'Se preparó su consulta para empresas@grupodelgado.pe. Si no abrió su gestor de correo, envíe directamente a esa dirección.'
+        successMsg: 'Su consulta está lista para enviarse a empresas@grupodelgado.pe. Si su aplicación de correo no se abrió automáticamente, escríbanos directamente a esa dirección.',
+        mailLabels: {
+          name: 'Nombre',
+          org: 'Empresa / Entidad',
+          email: 'Correo electrónico',
+          topic: 'Área de interés',
+          message: 'Mensaje'
+        }
       },
       imgAlt: 'Vaciado de concreto en tablero de puente al atardecer'
     },
@@ -209,7 +231,7 @@ window.I18N_DATA = {
       address: 'San Isidro, Lima, Perú',
       quickLinksTitle: 'Secciones principales',
       notesTitle: 'Referencias normativas',
-      notesText: '1. Cifras OxI reportadas por ProInversión (El Peruano, oct. 2026). Marco: Ley N.º 32069, Ley N.º 29230 y D.S. N.º 038-2026-EF.',
+      notesText: '1. Cifras OxI reportadas por ProInversión (El Peruano, octubre de 2026). Marco: Ley N.º 32069, Ley N.º 29230 y D.S. N.º 038-2026-EF.',
       creditsSummary: 'Créditos fotográficos y socios',
       creditsIntro: 'Fotografías de obra civil vía Wikimedia Commons (CC0 / CC BY / dominio público) e imágenes institucionales de CYEL, Quantum, General Water, HighTech Solutions, Grupo Romero, Grupo Gloria y Grupo Breca.',
       legal: '© 2026 Grupo Delgado · Expositor institucional',
@@ -218,8 +240,20 @@ window.I18N_DATA = {
   },
   pt: {
     metaTitle: 'Grupo Delgado | Infraestrutura, Parceiros Estratégicos e Obras por Impuestos no Peru',
-    metaDescription: 'Grupo construtor com 7 parceiros do México, Brasil e Peru para rodovias, água MBR/POCS, CFTV/TI, hospitais e Obras por Impuestos (Lei 29230).',
+    metaDescription: 'Grupo construtor com 7 parceiros do México, Brasil e Peru para rodovias, água MBR/POCS, segurança eletrônica CFTV/TI, hospitais e Obras por Impuestos (Lei 29230).',
     skip: 'Ir para o conteúdo',
+    aria: {
+      mainNav: 'Navegação principal',
+      mobileNav: 'Menu móvel',
+      footerNav: 'Links do rodapé',
+      langSwitch: 'Selecionar idioma',
+      execSummary: 'Resumo executivo',
+      partnersMarquee: 'Parceiros e aliados estratégicos',
+      filterPartners: 'Filtrar parceiros',
+      filterProjects: 'Filtrar projetos por especialidade',
+      filterGallery: 'Filtrar galeria por parceiro',
+      oxiDiagram: 'Fluxo de emissão e compensação de certificados CIPRL e CIPGN'
+    },
     nav: {
       home: 'Início',
       group: 'O grupo',
@@ -231,15 +265,16 @@ window.I18N_DATA = {
       menuLabel: 'Menu'
     },
     hero: {
-      eyebrow: 'Infraestrutura · Água · Segurança TI · OxI no Peru',
+      eyebrow: 'Infraestrutura · Água · Segurança e TI · OxI no Peru',
       title: 'Grupo construtor e parceiros para o Peru',
-      lead: 'Ecossistema de construtoras, engenharia hídrica, CFTV/TI e grandes grupos empresariais para licitar e executar obras públicas e Obras por Impuestos.',
+      lead: 'Ecossistema de construtoras, engenharia hídrica, segurança eletrônica CFTV/TI e grandes grupos empresariais para licitar e executar obras públicas e Obras por Impuestos.',
       ctaPrimary: 'Ver parceiros (7)',
       ctaSecondary: 'Galeria de projetos',
       scrollCue: 'Explorar resumo',
+      imgAlt: 'Torres corporativas em construção com gruas',
       glassCards: [
-        ['7 Parceiros · 3 Países', 'Construtoras, água, CFTV/TI e grupos do México, Brasil e Peru'],
-        ['310 Equipamentos · S/ 500M', 'Maquinário próprio, cartas fiança e certificações ISO'],
+        ['7 Parceiros · 3 Países', 'Construtoras, engenharia hídrica, CFTV/TI e grupos do México, Brasil e Peru'],
+        ['310 Equipamentos · S/ 500M', 'Maquinário próprio, cartas de fiança e certificações ISO'],
         ['Lei 32069 · Lei 29230', 'Licitações públicas, PPPs, G2G e Obras por Impuestos']
       ]
     },
@@ -251,9 +286,9 @@ window.I18N_DATA = {
       lead: 'Aliança de construtoras, especialistas técnicos e grupos corporativos para estruturar, financiar e executar obras públicas no Peru.',
       rows: [
         ['Consórcio especializado', 'Cada obra é conduzida pela parceira com maior experiência comprovada naquela frente', 'México · Brasil · Peru'],
-        ['Capacidade instalada', 'Frota própria, estações hidráulicas, sistemas CFTV/TI e certificações ISO 9001, 14001 e 45001', '310 equipamentos · ISO'],
-        ['Base em Lima', 'Registro RNP, estrutura jurídica/fiscal, engenharia e cartas fiança no Peru', 'S/ 500 milhões'],
-        ['Ciclo completo', 'Seleção do edital ou OxI, formação do consórcio, execução e liquidação final', 'Turnkey']
+        ['Capacidade instalada', 'Frota própria, estações de tratamento, sistemas de CFTV/TI e certificações ISO 9001, 14001 e 45001', '310 equipamentos · ISO'],
+        ['Base em Lima', 'Cadastro no RNP, estrutura jurídica e fiscal, engenharia e cartas de fiança no Peru', 'S/ 500 milhões'],
+        ['Ciclo completo', 'Seleção do edital ou OxI, formação do consórcio, execução e liquidação final', 'Chave na mão']
       ],
       imgAlt: 'Estrutura metálica de edifício de seis pavimentos em construção'
     },
@@ -277,6 +312,7 @@ window.I18N_DATA = {
       viewProfile: 'Ver resumo',
       visitSite: 'Site oficial',
       photosCount: '{n} fotos',
+      photoLabel: 'Foto',
       prevPhoto: 'Foto anterior',
       nextPhoto: 'Próxima foto',
       galleryTitle: 'Galeria fotográfica completa',
@@ -295,12 +331,12 @@ window.I18N_DATA = {
     projectsShowcase: {
       badge: '14 Casos em Destaque',
       title: 'Projetos executados pelos nossos parceiros',
-      lead: 'Soluções reais em rodovias, tratamento e reúso de água, CFTV/TI, portos, cimento e complexos corporativos.',
+      lead: 'Soluções reais em rodovias, tratamento e reúso de água, CFTV e infraestrutura de TI, portos, cimento e complexos corporativos.',
       filters: {
         all: 'Todos (14)',
         vial: 'Rodovias e Pontes',
         agua: 'Água e Saneamento',
-        ti: 'CFTV e Infraestrutura TI',
+        ti: 'CFTV e Infraestrutura de TI',
         industria: 'Portos, Cimento e Saúde'
       },
       ctaSimilar: 'Solicitar projeto semelhante',
@@ -315,6 +351,7 @@ window.I18N_DATA = {
       eyebrow: 'Expositor Visual · 7 Parceiros · 43 Fotografias',
       title: 'Galeria de projetos e casos comprovados',
       lead: 'Acervo fotográfico e técnico das obras realizadas pelos nossos parceiros, pronto para licitações e Obras por Impuestos no Peru.',
+      heroImgAlt: 'Construção de pontes e viadutos de grande porte',
       pills: ['14 Casos em Destaque', '43 Fotografias', '7 Parceiros'],
       ctaCases: 'Ver 14 casos',
       ctaPhotos: 'Ver 43 fotos',
@@ -339,8 +376,8 @@ window.I18N_DATA = {
         {
           key: 'salud',
           title: 'Hospitais, escolas e CFTV/TI',
-          desc: 'Edificação pública hospitalar e escolar integrada com segurança eletrônica CFTV e redes TI.',
-          caption: 'Edificação pública antissísmica com sistemas de TI'
+          desc: 'Edificações públicas de saúde e educação equipadas com segurança eletrônica, CFTV e redes de TI.',
+          caption: 'Edificação pública antissísmica com segurança eletrônica e TI'
         },
         {
           key: 'rio',
@@ -351,7 +388,7 @@ window.I18N_DATA = {
         {
           key: 'puente',
           title: 'Pontes e concessões viárias',
-          desc: 'Pontes veiculares de grandes vãos, trevos em desnível e corredores logísticos.',
+          desc: 'Pontes rodoviárias de grandes vãos, trevos em desnível e corredores logísticos.',
           caption: 'Pontes de grande vão em concreto e aço'
         }
       ]
@@ -362,15 +399,15 @@ window.I18N_DATA = {
       cards: [
         ['Licitação Pública', 'Obras de grande e médio porte em consórcio com acervo internacional comprovado.', 'Lei 32069'],
         ['Obras por Impuestos', 'Financiamento privado compensado no imposto de renda via certificados CIPRL e CIPGN.', 'Lei 29230 · D.U. 010'],
-        ['PPPs e Concessões', 'Concessões rodoviárias, estações de água e infraestrutura com operação de longo prazo.', 'Regime APP'],
+        ['PPPs e Concessões', 'Concessões rodoviárias, estações de água e infraestrutura com operação de longo prazo.', 'Regime de PPP'],
         ['G2G e Retomada', 'Acordos Governo a Governo e conclusão de saldos de obras públicas paralisadas.', 'G2G · Lei 31589']
       ],
-      oxiTitle: 'Como funciona Obras por Impuestos (OxI)',
-      oxiLead: 'A empresa privada financia a obra com seus tributos e o grupo executa; entre janeiro e setembro de 2026 foram adjudicados S/ 9 409 milhões no Peru.¹',
+      oxiTitle: 'Como funciona o regime de Obras por Impuestos (OxI)',
+      oxiLead: 'A empresa privada financia a obra com seus tributos e o grupo executa; entre janeiro e setembro de 2026, foram adjudicados S/ 9.409 milhões no Peru.¹',
       oxiRows: [
         ['Pagamento direto à executora', 'A financiadora paga por medição aprovada sem depender do orçamento público anual', 'Lei 29230'],
         ['Certificados CIPRL / CIPGN', 'O Tesouro emite títulos eletrônicos negociáveis a cada avanço aprovado', 'CIPRL · CIPGN'],
-        ['Até 80 % dos impostos', 'Compensáveis em IR, IGV, ISC e ITAN para empresas financiadoras', 'D.S. 038-2026-EF']
+        ['Até 80% dos impostos', 'Compensáveis em IR, IGV, ISC e ITAN para empresas financiadoras', 'D.S. 038-2026-EF']
       ],
       diagram: {
         root: 'CIPRL · CIPGN',
@@ -378,9 +415,9 @@ window.I18N_DATA = {
         b1a: 'Imposto de Renda',
         b1b: 'IGV · ISC · ITAN',
         b2: 'Transferir',
-        b2a: 'Negociável a terceiros',
+        b2a: 'Transferível a terceiros',
         b3: 'Emitir',
-        b3a: 'Por avanço aprovado'
+        b3a: 'Por medição aprovada'
       }
     },
     faq: {
@@ -395,9 +432,9 @@ window.I18N_DATA = {
       title: 'Contato direto',
       lead: 'Fale com a área correspondente ou envie sua solicitação. Atendimento em espanhol, português e inglês.',
       channels: [
-        ['Órgãos públicos e PROINVERSIÓN', 'Governos regionais, prefeituras e gestão OxI', 'entidades@grupodelgado.pe'],
+        ['Órgãos públicos e ProInversión', 'Governos regionais, prefeituras e gestão OxI', 'entidades@grupodelgado.pe'],
         ['Empresas, parceiros e financiadoras', 'Consórcios, construtoras, engenharia, água, TI e OxI', 'empresas@grupodelgado.pe'],
-        ['Base em Lima, Peru', 'San Isidro, Lima — Coordenação corporativa e obra', '']
+        ['Base em Lima, Peru', 'San Isidro, Lima — Coordenação corporativa e de obras', '']
       ],
       form: {
         title: 'Solicitar reunião ou consórcio',
@@ -418,7 +455,14 @@ window.I18N_DATA = {
         msgPh: 'Informe o projeto, especialidade ou edital de interesse...',
         submit: 'Preparar e-mail de contato',
         errRequired: 'Preencha todos os campos obrigatórios com um e-mail válido.',
-        successMsg: 'Sua consulta foi preparada para empresas@grupodelgado.pe. Caso o e-mail não abra automaticamente, escreva para esse endereço.'
+        successMsg: 'Sua consulta foi preparada para empresas@grupodelgado.pe. Caso o e-mail não abra automaticamente, escreva para esse endereço.',
+        mailLabels: {
+          name: 'Nome',
+          org: 'Empresa / Órgão',
+          email: 'E-mail',
+          topic: 'Área de interesse',
+          message: 'Mensagem'
+        }
       },
       imgAlt: 'Concretagem de tabuleiro de ponte ao entardecer'
     },
@@ -426,7 +470,7 @@ window.I18N_DATA = {
       address: 'San Isidro, Lima, Peru',
       quickLinksTitle: 'Seções principais',
       notesTitle: 'Referências normativas',
-      notesText: '1. Números OxI divulgados pela ProInversión (El Peruano, out. 2026). Marco: Lei nº 32069, Lei nº 29230 e D.S. nº 038-2026-EF.',
+      notesText: '1. Números OxI divulgados pela ProInversión (El Peruano, outubro de 2026). Marco: Lei nº 32069, Lei nº 29230 e D.S. nº 038-2026-EF.',
       creditsSummary: 'Créditos fotográficos e parceiros',
       creditsIntro: 'Fotografias de obras via Wikimedia Commons (CC0 / CC BY / domínio público) e registros institucionais de CYEL, Quantum, General Water, HighTech Solutions, Grupo Romero, Grupo Gloria e Grupo Breca.',
       legal: '© 2026 Grupo Delgado · Expositor institucional',
@@ -437,6 +481,18 @@ window.I18N_DATA = {
     metaTitle: 'Grupo Delgado | Infrastructure, Strategic Partners & Obras por Impuestos in Peru',
     metaDescription: 'Construction ecosystem uniting 7 leaders from Mexico, Brazil & Peru for highways, MBR/POCS water, CCTV/IT & Obras por Impuestos (Law 29230).',
     skip: 'Skip to content',
+    aria: {
+      mainNav: 'Main navigation',
+      mobileNav: 'Mobile menu',
+      footerNav: 'Footer links',
+      langSwitch: 'Select language',
+      execSummary: 'Executive summary',
+      partnersMarquee: 'Strategic partners and allies',
+      filterPartners: 'Filter partners',
+      filterProjects: 'Filter projects by sector',
+      filterGallery: 'Filter gallery by partner',
+      oxiDiagram: 'Issuance and usage diagram of CIPRL and CIPGN certificates'
+    },
     nav: {
       home: 'Home',
       group: 'The Group',
@@ -454,8 +510,9 @@ window.I18N_DATA = {
       ctaPrimary: 'View partners (7)',
       ctaSecondary: 'Project gallery',
       scrollCue: 'Explore overview',
+      imgAlt: 'Corporate towers under construction with tower cranes',
       glassCards: [
-        ['7 Partners · 3 Countries', 'Builders, water engineering, CCTV/IT & groups from Mexico, Brazil & Peru'],
+        ['7 Partners · 3 Countries', 'Contractors, water engineering, CCTV/IT & corporate groups from Mexico, Brazil & Peru'],
         ['310 Units · S/ 500M', 'Owned machinery fleet, bonding lines & ISO certifications'],
         ['Law 32069 · Law 29230', 'Public tenders, PPPs, G2G & Obras por Impuestos']
       ]
@@ -494,6 +551,7 @@ window.I18N_DATA = {
       viewProfile: 'View summary',
       visitSite: 'Official site',
       photosCount: '{n} photos',
+      photoLabel: 'Photo',
       prevPhoto: 'Previous photo',
       nextPhoto: 'Next photo',
       galleryTitle: 'Full partner photo archive',
@@ -532,6 +590,7 @@ window.I18N_DATA = {
       eyebrow: 'Visual Showcase · 7 Partners · 43 Photos',
       title: 'Project gallery & proven track record',
       lead: 'Technical and photographic portfolio of real infrastructure delivered by our partners, ready for tenders and Obras por Impuestos in Peru.',
+      heroImgAlt: 'Large-scale bridge and viaduct construction',
       pills: ['14 Featured Cases', '43 Photographs', '7 Partners'],
       ctaCases: 'View 14 cases',
       ctaPhotos: 'View 43 photos',
@@ -550,13 +609,13 @@ window.I18N_DATA = {
         {
           key: 'dren',
           title: 'Water, drainage & sanitation',
-          desc: 'ETA/ETE plants, POCS advanced oxidation, MBR reuse, pipelines, and storm drainage.',
+          desc: 'Water & wastewater plants, POCS advanced oxidation, MBR reuse, pipelines, and storm drainage.',
           caption: 'Hydraulic structures and treatment plants'
         },
         {
           key: 'salud',
           title: 'Hospitals, schools & CCTV/IT',
-          desc: 'Seismic-grade health and education facilities equipped with electronic security CCTV & IT networks.',
+          desc: 'Seismic-grade health and education facilities equipped with electronic security, CCTV, and IT networks.',
           caption: 'Public facilities integrated with electronic security & IT'
         },
         {
@@ -575,7 +634,7 @@ window.I18N_DATA = {
     },
     modalidades: {
       title: 'Tenders & Obras por Impuestos',
-      lead: 'Active under Peru’s Public Procurement Law 32069 alongside private-investment delivery frameworks.',
+      lead: 'We participate under Peru’s Public Procurement Law 32069 and private-investment delivery frameworks.',
       cards: [
         ['Public Tender', 'Large and mid-scale works bid in consortium combining international credentials.', 'Law 32069'],
         ['Obras por Impuestos', 'Private tax-credit infrastructure funding reimbursed via CIPRL and CIPGN certificates.', 'Law 29230 · D.U. 010'],
@@ -583,7 +642,7 @@ window.I18N_DATA = {
         ['G2G & Restarted Works', 'Government-to-Government agreements and completion of stalled public contracts.', 'G2G · Law 31589']
       ],
       oxiTitle: 'How Obras por Impuestos (OxI) works',
-      oxiLead: 'A private sponsor funds the work against corporate taxes while the group executes; S/ 9,409 million were awarded in Peru between Jan and Sep 2026.¹',
+      oxiLead: 'A private sponsor funds the work against corporate taxes while the group executes; S/ 9,409 million were awarded in Peru between January and September 2026.¹',
       oxiRows: [
         ['Direct sponsor payment', 'Contractors are paid upon approved milestones without annual budget delays', 'Law 29230'],
         ['CIPRL / CIPGN certificates', 'Treasury issues electronic tradable tax certificates for every approved milestone', 'CIPRL · CIPGN'],
@@ -612,7 +671,7 @@ window.I18N_DATA = {
       title: 'Direct contact',
       lead: 'Reach the right desk directly or submit your inquiry. We respond in Spanish, Portuguese, and English.',
       channels: [
-        ['Public agencies & PROINVERSIÓN', 'Regional governments, municipalities, and OxI desks', 'entidades@grupodelgado.pe'],
+        ['Public agencies & ProInversión', 'Regional governments, municipalities, and OxI desks', 'entidades@grupodelgado.pe'],
         ['Companies, partners & sponsors', 'Joint ventures, builders, water/IT engineering, and OxI', 'empresas@grupodelgado.pe'],
         ['Lima operational base', 'San Isidro, Lima — Corporate & site coordination', '']
       ],
@@ -635,7 +694,14 @@ window.I18N_DATA = {
         msgPh: 'Share your project, specialty, or tender of interest...',
         submit: 'Prepare contact email',
         errRequired: 'Please complete all required fields with a valid email address.',
-        successMsg: 'Your inquiry was prepared for empresas@grupodelgado.pe. If your email app did not open automatically, please write directly to that address.'
+        successMsg: 'Your inquiry was prepared for empresas@grupodelgado.pe. If your email app did not open automatically, please write directly to that address.',
+        mailLabels: {
+          name: 'Name',
+          org: 'Company / Agency',
+          email: 'Email',
+          topic: 'Area of interest',
+          message: 'Message'
+        }
       },
       imgAlt: 'Concrete pour on a bridge deck at sunset'
     },
@@ -643,7 +709,7 @@ window.I18N_DATA = {
       address: 'San Isidro, Lima, Peru',
       quickLinksTitle: 'Key sections',
       notesTitle: 'Regulatory notes',
-      notesText: '1. OxI figures reported by ProInversión (El Peruano, Oct 2026). Framework: Law 32069, Law 29230 & D.S. 038-2026-EF.',
+      notesText: '1. OxI figures reported by ProInversión (El Peruano, October 2026). Framework: Law 32069, Law 29230 & D.S. 038-2026-EF.',
       creditsSummary: 'Photo & partner credits',
       creditsIntro: 'Civil engineering photography via Wikimedia Commons (CC0 / CC BY / public domain) alongside official partner imagery from CYEL, Quantum, General Water, HighTech Solutions, Grupo Romero, Grupo Gloria & Grupo Breca.',
       legal: '© 2026 Grupo Delgado · Institutional Showcase',

@@ -75,6 +75,11 @@
       if (typeof val === 'string') el.textContent = val;
     });
 
+    $$('[data-i18n-aria]').forEach(el => {
+      const val = getNested(dict, el.dataset.i18nAria);
+      if (typeof val === 'string') el.setAttribute('aria-label', val);
+    });
+
     $$('[data-page-link]').forEach(a => {
       a.setAttribute('href', buildPageHref(a.dataset.pageLink || ''));
     });
@@ -110,8 +115,16 @@
     renderContactChannels();
     renderContactForm();
 
+    if ($('#hero-bg-img') && dict.hero?.imgAlt) $('#hero-bg-img').alt = dict.hero.imgAlt;
+    if ($('#gallery-hero-img') && dict.galleryPage?.heroImgAlt) $('#gallery-hero-img').alt = dict.galleryPage.heroImgAlt;
     if ($('#quienes-img') && dict.quienes?.imgAlt) $('#quienes-img').alt = dict.quienes.imgAlt;
     if ($('#contacto-img') && dict.contacto?.imgAlt) $('#contacto-img').alt = dict.contacto.imgAlt;
+    if (Array.isArray(dict.servicios?.items)) {
+      dict.servicios.items.forEach(item => {
+        const img = $(`#servicios-stage img[data-peek-for="${item.key}"]`);
+        if (img && item.title) img.alt = item.title;
+      });
+    }
 
     if (modalPartnerId) renderModalContent();
   }
@@ -521,8 +534,9 @@
     }
 
     if ($('#modal-thumbs')) {
+      const photoWord = t('partners.photoLabel') || 'Foto';
       $('#modal-thumbs').innerHTML = photos.map((item, idx) => `
-        <button type="button" class="modal__thumb ${idx === modalPhotoIdx ? 'is-active' : ''}" data-modal-thumb="${idx}" aria-label="Foto ${idx + 1}">
+        <button type="button" class="modal__thumb ${idx === modalPhotoIdx ? 'is-active' : ''}" data-modal-thumb="${idx}" aria-label="${escapeHtml(photoWord)} ${idx + 1}">
           <img src="${escapeHtml(item.src)}" alt="">
         </button>
       `).join('');
@@ -760,9 +774,16 @@
           return;
         }
 
+        const labels = t('contacto.form.mailLabels') || {
+          name: 'Nombre',
+          org: 'Empresa / Entidad',
+          email: 'E-mail',
+          topic: 'Área de interés',
+          message: 'Mensaje'
+        };
         const subject = encodeURIComponent(`[Grupo Delgado] ${topic} — ${org}`);
         const body = encodeURIComponent(
-          `Nombre / Nome: ${name}\nEmpresa / Entidad: ${org}\nE-mail: ${email}\nÁrea: ${topic}\n\nMensaje:\n${msg}`
+          `${labels.name}: ${name}\n${labels.org}: ${org}\n${labels.email}: ${email}\n${labels.topic}: ${topic}\n\n${labels.message}:\n${msg}`
         );
         window.location.href = `mailto:empresas@grupodelgado.pe?subject=${subject}&body=${body}`;
         status.textContent = t('contacto.form.successMsg');
