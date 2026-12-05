@@ -1,5 +1,6 @@
 (function () {
   const PARTNERS = window.PARTNERS_DATA || [];
+  const PROJECTS = window.PARTNER_PROJECTS_DATA || [];
   const I18N = window.I18N_DATA || {};
 
   let currentLang = (() => {
@@ -14,6 +15,7 @@
   })();
 
   let currentFilter = 'all';
+  let currentProjectFilter = 'all';
   let currentGalleryFilter = 'all';
   let galleryExpanded = false;
   let currentServiceKey = 'vias';
@@ -64,11 +66,13 @@
       backTop.title = dict.footer.backToTop;
     }
 
+    renderHeroGlassCards();
     renderHeroStrip();
     renderMarquee();
     renderRows('#quienes-rows', dict.quienes.rows);
     renderStats();
     renderPartners();
+    renderFeaturedProjects();
     renderGalleryFilters();
     renderGallery();
     renderServices();
@@ -104,6 +108,59 @@
         ${value ? `<span class="rows__value">${escapeHtml(value)}</span>` : ''}
       </li>
     `).join('');
+  }
+
+  function renderHeroGlassCards() {
+    const host = $('#hero-glass-cards');
+    if (!host) return;
+    const cards = t('hero.glassCards');
+    if (!Array.isArray(cards)) return;
+    host.innerHTML = cards.map(([title, desc]) => `
+      <div class="hero-glass-card">
+        <strong>${escapeHtml(title)}</strong>
+        <span>${escapeHtml(desc)}</span>
+      </div>
+    `).join('');
+  }
+
+  function renderFeaturedProjects() {
+    const grid = $('#projects-grid');
+    if (!grid) return;
+    const list = PROJECTS.filter(item => currentProjectFilter === 'all' || item.category === currentProjectFilter);
+    const ctaSimilar = t('projectsShowcase.ctaSimilar') || 'Solicitar proyecto similar';
+    const ctaPhoto = t('projectsShowcase.ctaPhoto') || 'Ampliar foto';
+
+    grid.innerHTML = list.map(proj => {
+      const title = proj.title[currentLang] || proj.title.es;
+      const loc = proj.location[currentLang] || proj.location.es;
+      const impact = proj.impact[currentLang] || proj.impact.es;
+      const desc = proj.description[currentLang] || proj.description.es;
+
+      return `
+        <article class="project-card" id="project-${escapeHtml(proj.id)}">
+          <div class="project-card__media">
+            <img src="${escapeHtml(proj.photo)}" alt="${escapeHtml(proj.partnerName)} — ${escapeHtml(title)}" loading="lazy">
+            <div class="project-card__badges">
+              <span class="glass-pill">${escapeHtml(proj.partnerName)}</span>
+              <span class="glass-pill">${escapeHtml(loc)}</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__impact">${escapeHtml(impact)}</span>
+            <h3 class="project-card__title">${escapeHtml(title)}</h3>
+            <p class="project-card__desc">${escapeHtml(desc)}</p>
+          </div>
+          <div class="project-card__foot">
+            <button type="button" class="btn btn--primary btn--sm" data-inquire-project="${escapeHtml(proj.id)}">
+              ${escapeHtml(ctaSimilar)} &rarr;
+            </button>
+            <button type="button" class="btn btn--secondary btn--sm" data-open-partner="${escapeHtml(proj.partnerId)}" data-open-photo-idx="${Number(proj.photoIdx || 0)}">
+              ${escapeHtml(ctaPhoto)}
+            </button>
+          </div>
+        </article>
+      `;
+    }).join('');
   }
 
   function renderHeroStrip() {
@@ -548,6 +605,42 @@
           b.setAttribute('aria-pressed', String(b.dataset.filter === currentFilter));
         });
         renderPartners();
+        return;
+      }
+
+      const projFilterBtn = e.target.closest('[data-project-filter]');
+      if (projFilterBtn) {
+        currentProjectFilter = projFilterBtn.dataset.projectFilter;
+        $$('#projects-filters .filter-btn').forEach(b => {
+          b.setAttribute('aria-pressed', String(b.dataset.projectFilter === currentProjectFilter));
+        });
+        renderFeaturedProjects();
+        return;
+      }
+
+      const inquireBtn = e.target.closest('[data-inquire-project]');
+      if (inquireBtn) {
+        const proj = PROJECTS.find(item => item.id === inquireBtn.dataset.inquireProject);
+        if (proj) {
+          const title = proj.title[currentLang] || proj.title.es;
+          const tmpl = t('projectsShowcase.inquiryTemplate') || 'Hola, deseo información sobre "{title}" ({partner}).';
+          const topicEl = $('#f-topic');
+          const msgEl = $('#f-msg');
+          const nameEl = $('#f-name');
+          const contactSec = $('#contacto');
+          if (topicEl && typeof proj.contactTopicIdx === 'number' && topicEl.options[proj.contactTopicIdx]) {
+            topicEl.selectedIndex = proj.contactTopicIdx;
+          }
+          if (msgEl) {
+            msgEl.value = tmpl.replace('{title}', title).replace('{partner}', proj.partnerName);
+          }
+          if (contactSec) {
+            contactSec.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+          }
+          if (nameEl) {
+            setTimeout(() => nameEl.focus({ preventScroll: true }), 180);
+          }
+        }
         return;
       }
 

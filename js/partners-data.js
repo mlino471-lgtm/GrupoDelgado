@@ -87,6 +87,22 @@ window.PARTNERS_DATA = [
           pt: 'Distribuidor viário metropolitano e passagens em desnível',
           en: 'Metropolitan road distributor and grade-separated overpasses'
         }
+      },
+      {
+        src: 'assets/partners/cyel/proj-7.jpg',
+        caption: {
+          es: 'Entronque y viaducto urbano iluminado de alto flujo vehicular',
+          pt: 'Trevo e viaduto urbano iluminado de alto fluxo veicular',
+          en: 'Illuminated urban highway interchange and overpass'
+        }
+      },
+      {
+        src: 'assets/partners/cyel/proj-8.jpg',
+        caption: {
+          es: 'Corredor carretero y obras de infraestructura vial de gran escala',
+          pt: 'Corredor rodoviário e obras de infraestrutura viária de grande porte',
+          en: 'Large-scale highway corridor and civil roadworks'
+        }
       }
     ]
   },
@@ -254,6 +270,22 @@ window.PARTNERS_DATA = [
           es: 'Circuito cerrado de economía circular del agua para torres y servicios',
           pt: 'Circuito fechado de economia circular da água para torres e serviços',
           en: 'Closed-loop circular water system for cooling and utilities'
+        }
+      },
+      {
+        src: 'assets/partners/general-water/proj-7.jpg',
+        caption: {
+          es: 'Reservorios de agua tratada y estación de bombeo de autonomía hídrica',
+          pt: 'Reservatórios de água tratada e estação elevatória de autonomia hídrica',
+          en: 'Treated water storage tanks and autonomous pumping station'
+        }
+      },
+      {
+        src: 'assets/partners/general-water/proj-8.jpg',
+        caption: {
+          es: 'Inspección operativa sobre reactores modulares de saneamiento corporativo',
+          pt: 'Inspeção operacional em reatores modulares de saneamento corporativo',
+          en: 'Operational inspection over modular corporate treatment reactors'
         }
       }
     ]
@@ -594,5 +626,302 @@ window.PARTNERS_DATA = [
         }
       }
     ]
+  }
+];
+
+window.PARTNER_PROJECTS_DATA = [
+  {
+    id: 'cyel-nextlalpan',
+    partnerId: 'cyel',
+    partnerName: 'CYEL',
+    category: 'vial',
+    photo: 'assets/partners/cyel/proj-2.jpg',
+    photoIdx: 1,
+    contactTopicIdx: 0,
+    location: { es: 'Estado de México · Perú', pt: 'Estado do México · Peru', en: 'State of Mexico · Peru' },
+    impact: { es: '+27 años · ISO 9001 / 14001 / 37001', pt: '+27 anos · ISO 9001 / 14001 / 37001', en: '27+ years · ISO 9001 / 14001 / 37001' },
+    title: {
+      es: 'Puente Vehicular Nextlalpan y Viaductos de Alta Capacidad',
+      pt: 'Ponte Veicular Nextlalpan e Viadutos de Alta Capacidade',
+      en: 'Nextlalpan Vehicular Bridge & High-Capacity Viaducts'
+    },
+    description: {
+      es: 'Ingeniería estructural y construcción de puentes vehiculares de gran luz, pilotes profundos y superestructuras de concreto para conectar corredores logísticos de tráfico pesado con cumplimiento estricto de plazos.',
+      pt: 'Engenharia estrutural e construção de pontes veiculares de grande vão, fundações profundas e superestruturas de concreto para conectar corredores logísticos pesados com entrega no prazo.',
+      en: 'Structural engineering and construction of long-span vehicular bridges and concrete superstructures connecting heavy-freight corridors on schedule.'
+    }
+  },
+  {
+    id: 'cyel-molinito',
+    partnerId: 'cyel',
+    partnerName: 'CYEL',
+    category: 'vial',
+    photo: 'assets/partners/cyel/proj-7.jpg',
+    photoIdx: 6,
+    contactTopicIdx: 0,
+    location: { es: 'Tlaxcala / Colima · México', pt: 'Tlaxcala / Colima · México', en: 'Tlaxcala / Colima · Mexico' },
+    impact: { es: 'Obra vial + alumbrado y electrificación', pt: 'Obra viária + iluminação e eletrificação', en: 'Highway civil + lighting & electrification' },
+    title: {
+      es: 'Complejo Vial El Molinito y Libramiento Carretero',
+      pt: 'Complexo Viário El Molinito e Rodoanel Rodoviário',
+      en: 'El Molinito Highway Complex & Bypass Corridors'
+    },
+    description: {
+      es: 'Ejecución integral de distribuidores viales, entronques en desnivel, pavimentación asfáltica y electrificación vial para descongestionar nodos metropolitanos y optimizar el tránsito interregional.',
+      pt: 'Execução completa de distribuidores viários, trevos em desnível, pavimentação asfáltica e eletrificação viária para destravar nós metropolitanos e acelerar o tráfego regional.',
+      en: 'Turnkey grade-separated interchanges, asphalt paving, and road electrification designed to decongest metropolitan junctions and regional freight routes.'
+    }
+  },
+  {
+    id: 'quantum-pocs',
+    partnerId: 'quantum',
+    partnerName: 'Quantum',
+    category: 'agua',
+    photo: 'assets/partners/quantum/proj-1.jpg',
+    photoIdx: 0,
+    contactTopicIdx: 3,
+    location: { es: 'Brasil · Operación Sanitaria', pt: 'Brasil · Operação Sanitária', en: 'Brazil · Water Utilities' },
+    impact: { es: 'Tecnología propietaria POCS', pt: 'Tecnologia proprietária POCS', en: 'Proprietary POCS Technology' },
+    title: {
+      es: 'Oxidación Avanzada POCS para Plantas de Agua y Efluentes',
+      pt: 'Oxidação Avançada POCS para Estações de Água e Efluentes',
+      en: 'POCS Advanced Oxidation for Water & Effluent Plants'
+    },
+    description: {
+      es: 'Aplicación de Poli Óxido de Cloro y Silicio (POCS) y Oxígeno Cuántico para eliminar carga orgánica, color, olor y microorganismos resistentes, elevando la eficiencia operativa de ETAs y ETEs.',
+      pt: 'Aplicação de Poli Óxido de Cloro e Silício (POCS) e Oxigênio Quântico para remover carga orgânica, odor e patógenos resistentes, elevando o desempenho operacional de ETAs e ETEs.',
+      en: 'Application of Poly Chlorine Silicon Oxide (POCS) and Quantum Oxygen to remove organic load, odor, and resilient pathogens across potable and wastewater plants.'
+    }
+  },
+  {
+    id: 'quantum-seguridad-hidrica',
+    partnerId: 'quantum',
+    partnerName: 'Quantum',
+    category: 'agua',
+    photo: 'assets/partners/quantum/proj-5.jpg',
+    photoIdx: 4,
+    contactTopicIdx: 3,
+    location: { es: 'Cesan · Aegea · Copasa · Sanasa', pt: 'Cesan · Aegea · Copasa · Sanasa', en: 'Cesan · Aegea · Copasa · Sanasa' },
+    impact: { es: 'Validación química y ambiental', pt: 'Validação química e ambiental', en: 'Chemical & Environmental Validation' },
+    title: {
+      es: 'Control Analítico y Seguridad Hídrica para Concesionarias',
+      pt: 'Controle Analítico e Segurança Hídrica para Concessionárias',
+      en: 'Analytical Control & Water Security for Utilities'
+    },
+    description: {
+      es: 'Ensayos de laboratorio, calibración de dosificación oxidante y soporte técnico de ingeniería química y biológica para reducir costos con reactivos y garantizar cumplimiento normativo sanitario.',
+      pt: 'Ensaios laboratoriais (Jar Test), calibração de dosagem oxidante e engenharia química/biológica para reduzir consumo de insumos e assegurar conformidade ambiental.',
+      en: 'Laboratory jar testing, oxidation dosing calibration, and chemical-biological engineering reducing reagent costs while ensuring strict regulatory compliance.'
+    }
+  },
+  {
+    id: 'gw-iguatemi',
+    partnerId: 'general-water',
+    partnerName: 'General Water',
+    category: 'agua',
+    photo: 'assets/partners/general-water/proj-1.jpg',
+    photoIdx: 0,
+    contactTopicIdx: 3,
+    location: { es: 'Campinas / São Paulo · Brasil', pt: 'Campinas / São Paulo · Brasil', en: 'Campinas / São Paulo · Brazil' },
+    impact: { es: 'Pionero en reúso MBR', pt: 'Pioneiro em reúso MBR', en: 'Pioneer in MBR Water Reuse' },
+    title: {
+      es: 'Sistema de Reúso de Agua MBR — Shopping Iguatemi Campinas',
+      pt: 'Sistema de Reúso de Água MBR — Shopping Iguatemi Campinas',
+      en: 'MBR Water Reuse Plant — Iguatemi Campinas Complex'
+    },
+    description: {
+      es: 'Estación productora de agua de reúso (EPAR) con biorreactores de membrana MBR que transforma efluentes tratados en agua de alta pureza para torres de enfriamiento, riego y servicios generales.',
+      pt: 'Estação produtora de água de reúso (EPAR) com biorreatores de membrana MBR que converte efluentes tratados em água de alta qualidade para torres de resfriamento e utilidades.',
+      en: 'MBR membrane bioreactor reclamation station converting treated effluent into high-purity reuse water for cooling towers, irrigation, and facility utilities.'
+    }
+  },
+  {
+    id: 'gw-onsite',
+    partnerId: 'general-water',
+    partnerName: 'General Water',
+    category: 'agua',
+    photo: 'assets/partners/general-water/proj-7.jpg',
+    photoIdx: 6,
+    contactTopicIdx: 3,
+    location: { es: 'Aeropuertos, Malls e Industrias', pt: 'Aeroportos, Shoppings e Indústrias', en: 'Airports, Malls & Industry' },
+    impact: { es: '~140 grandes clientes · Capex propio', pt: '~140 grandes clientes · Capex próprio', en: '~140 enterprise clients · Self-funded' },
+    title: {
+      es: 'Plantas ETA / ETE On-Site con Inversión Propia y Autonomía Hídrica',
+      pt: 'Estações ETA / ETE On-Site com Investimento Próprio e Autonomia Hídrica',
+      en: 'Self-Funded On-Site Water & Sewage Utilities'
+    },
+    description: {
+      es: 'Financiamiento, ingeniería, construcción y operación integral de pozos profundos, plantas de potabilización y tratamiento de efluentes donde el cliente paga solo por metro cúbico tratado.',
+      pt: 'Financiamento, projeto, construção e operação contínua de poços profundos, ETAs e ETEs no modelo utilitário, em que o contratante remunera apenas o volume tratado.',
+      en: 'Full Capex financing, engineering, construction, and O&M of deep wells, potable water plants, and effluent stations billed strictly per treated cubic meter.'
+    }
+  },
+  {
+    id: 'hightech-cftv',
+    partnerId: 'hightech',
+    partnerName: 'HighTech Solutions',
+    category: 'ti',
+    photo: 'assets/partners/hightech/proj-2.jpg',
+    photoIdx: 0,
+    contactTopicIdx: 3,
+    location: { es: 'Brasil · Cobertura Corporativa', pt: 'Brasil · Cobertura Corporativa', en: 'Brazil · Enterprise Coverage' },
+    impact: { es: 'Seguridad electrónica + CFTV IP', pt: 'Segurança eletrônica + CFTV IP', en: 'Electronic Security + IP CCTV' },
+    title: {
+      es: 'Seguridad Electrónica, CFTV IP y Monitoreo Empresarial 24/7',
+      pt: 'Segurança Eletrônica, CFTV IP e Monitoramento Corporativo 24/7',
+      en: 'Electronic Security, IP CCTV & 24/7 Enterprise Monitoring'
+    },
+    description: {
+      es: 'Diseño e implantación de sistemas de seguridad electrónica, videovigilancia CFTV de alta definición, control de acceso perimetral y centros de monitoreo para obras, plantas e instalaciones críticas.',
+      pt: 'Projeto e implantação de segurança eletrônica, videomonitoramento CFTV de alta definição, controle de acesso perimetral e centrais para canteiros, plantas e sedes corporativas.',
+      en: 'Design and deployment of electronic security, high-definition IP CCTV surveillance, access control, and central monitoring for worksites and corporate facilities.'
+    }
+  },
+  {
+    id: 'hightech-infra-ti',
+    partnerId: 'hightech',
+    partnerName: 'HighTech Solutions',
+    category: 'ti',
+    photo: 'assets/partners/hightech/proj-3.jpg',
+    photoIdx: 2,
+    contactTopicIdx: 3,
+    location: { es: 'São Paulo / Brasil', pt: 'São Paulo / Brasil', en: 'São Paulo / Brazil' },
+    impact: { es: 'Cisco · Fortinet · Veeam · Acronis', pt: 'Cisco · Fortinet · Veeam · Acronis', en: 'Cisco · Fortinet · Veeam · Acronis' },
+    title: {
+      es: 'Infraestructura de TI, Redes Cisco/Fortinet y Sistemas a Medida',
+      pt: 'Infraestrutura de TI, Redes Cisco/Fortinet e Sistemas Sob Medida',
+      en: 'Enterprise IT Infrastructure, Cisco/Fortinet & Custom Software'
+    },
+    description: {
+      es: 'Arquitectura completa de redes corporativas, firewall perimetral, ciberseguridad Kaspersky/Bitdefender, respaldo automatizado y desarrollo de software de gestión (Gire Mais, Agend+, ATEND+).',
+      pt: 'Arquitetura completa de redes corporativas, firewall perimetral, cibersegurança Kaspersky/Bitdefender, backup automatizado e sistemas de gestão (Gire Mais, Agend+, ATEND+).',
+      en: 'End-to-end corporate network architecture, perimeter firewalls, endpoint security, automated disaster recovery, and custom management software.'
+    }
+  },
+  {
+    id: 'romero-tisur',
+    partnerId: 'grupo-romero',
+    partnerName: 'Grupo Romero',
+    category: 'industria',
+    photo: 'assets/partners/grupo-romero/proj-1.jpg',
+    photoIdx: 0,
+    contactTopicIdx: 1,
+    location: { es: 'Matarani, Arequipa · Perú', pt: 'Matarani, Arequipa · Peru', en: 'Matarani, Arequipa · Peru' },
+    impact: { es: 'Concesión portuaria estratégica', pt: 'Concessão portuária estratégica', en: 'Strategic Port Concession' },
+    title: {
+      es: 'Terminal Internacional del Sur — Puerto de Matarani (Tisur)',
+      pt: 'Terminal Internacional del Sur — Porto de Matarani (Tisur)',
+      en: 'Terminal Internacional del Sur — Port of Matarani (Tisur)'
+    },
+    description: {
+      es: 'Infraestructura portuaria multipropósito clave para el comercio exterior y la minería del sur peruano, integrada con las plataformas logísticas Ransa y Tramarsa en toda la costa del Pacífico.',
+      pt: 'Infraestrutura portuária multipropósito estratégica para o comércio exterior e mineração do sul peruano, integrada às plataformas logísticas Ransa e Tramarsa.',
+      en: 'Multipurpose deepwater port terminal serving southern Peru’s exports and mining supply chains alongside regional logistics leaders Ransa and Tramarsa.'
+    }
+  },
+  {
+    id: 'romero-energia-logistica',
+    partnerId: 'grupo-romero',
+    partnerName: 'Grupo Romero',
+    category: 'industria',
+    photo: 'assets/partners/grupo-romero/proj-5.jpg',
+    photoIdx: 4,
+    contactTopicIdx: 1,
+    location: { es: 'Corredor Sur y Lima · Perú', pt: 'Corredor Sul e Lima · Peru', en: 'Southern Corridor & Lima · Peru' },
+    impact: { es: 'Logística + Energía + Capacidad OxI', pt: 'Logística + Energia + Capacidade OxI', en: 'Logistics + Energy + OxI Backing' },
+    title: {
+      es: 'Corredor Logístico Ferroviario, Primax y Respaldo Financiero OxI',
+      pt: 'Corredor Logístico Ferroviário, Primax e Capacidade Financeira OxI',
+      en: 'Freight Logistics Corridors, Primax Energy & OxI Capacity'
+    },
+    description: {
+      es: 'Ecosistema multisectorial que articula suministro energético (Primax), agroindustria (Palmas, Caña Brava), consumo masivo (Alicorp) y solidez corporativa para estructurar inversiones de gran escala.',
+      pt: 'Ecossistema multissetorial integrando energia (Primax), agroindústria (Palmas, Caña Brava), bens de consumo (Alicorp) e solidez corporativa para grandes investimentos.',
+      en: 'Cross-sector platform combining Primax energy distribution, Palmas agribusiness, Alicorp manufacturing, and corporate strength for large-scale Peruvian investments.'
+    }
+  },
+  {
+    id: 'gloria-yura',
+    partnerId: 'grupo-gloria',
+    partnerName: 'Grupo Gloria',
+    category: 'industria',
+    photo: 'assets/partners/grupo-gloria/proj-4.jpg',
+    photoIdx: 3,
+    contactTopicIdx: 2,
+    location: { es: 'Arequipa · Perú', pt: 'Arequipa · Peru', en: 'Arequipa · Peru' },
+    impact: { es: 'Insumos estratégicos de obra civil', pt: 'Insumos estratégicos de obra civil', en: 'Core Civil Construction Supply' },
+    title: {
+      es: 'Planta Cementera Yura — Abastecimiento para Infraestructura Vial y Civil',
+      pt: 'Fábrica de Cimento Yura — Abastecimento para Obras Viárias e Civis',
+      en: 'Yura Cement Plant — Heavy Civil & Highway Material Supply'
+    },
+    description: {
+      es: 'Producción industrial de cementos de alta resistencia y concreto premezclado en el sur del Perú para respaldar carreteras, puentes, presas hidráulicas y edificaciones públicas de gran escala.',
+      pt: 'Produção industrial de cimentos de alta resistência e concreto no sul do Peru para sustentar rodovias, pontes, barragens hidráulicas e edificações públicas de grande porte.',
+      en: 'Industrial production of high-strength cement and concrete in southern Peru supporting highways, bridges, hydraulic structures, and large public buildings.'
+    }
+  },
+  {
+    id: 'gloria-complejos',
+    partnerId: 'grupo-gloria',
+    partnerName: 'Grupo Gloria',
+    category: 'industria',
+    photo: 'assets/partners/grupo-gloria/proj-5.jpg',
+    photoIdx: 4,
+    contactTopicIdx: 1,
+    location: { es: 'Perú y 6 países de América', pt: 'Peru e 6 países das Américas', en: 'Peru & 6 Latam Countries' },
+    impact: { es: '7 países · Industria y OxI', pt: '7 países · Indústria e OxI', en: '7 Countries · Industrial Scale' },
+    title: {
+      es: 'Complejos Industriales Soboce, Gloria, Coazúcar y Trupal',
+      pt: 'Complexos Industriais Soboce, Gloria, Coazúcar e Trupal',
+      en: 'Soboce, Gloria, Coazúcar & Trupal Industrial Complexes'
+    },
+    description: {
+      es: 'Red industrial diversificada en siete países con plantas alimentarias automatizadas, cementeras, agroindustria sostenible y manufactura de empaques, preparada para alianzas estratégicas y OxI.',
+      pt: 'Rede industrial diversificada em sete países com plantas alimentícias automatizadas, cimenteiras, agroindústria sustentável e embalagens, apta para parcerias e OxI.',
+      en: 'Diversified industrial footprint across seven countries spanning cement, automated food processing, sustainable agribusiness, and packaging.'
+    }
+  },
+  {
+    id: 'breca-urbanova',
+    partnerId: 'grupo-breca',
+    partnerName: 'Grupo Breca',
+    category: 'industria',
+    photo: 'assets/partners/grupo-breca/proj-1.jpg',
+    photoIdx: 0,
+    contactTopicIdx: 1,
+    location: { es: 'San Isidro, Lima · Perú', pt: 'San Isidro, Lima · Peru', en: 'San Isidro, Lima · Peru' },
+    impact: { es: 'Desarrollo urbano e inmobiliario líder', pt: 'Desenvolvimento urbano líder no Peru', en: 'Flagship Urban Development' },
+    title: {
+      es: 'Torre Begonias, The Westin Lima y Complejos La Rambla (Urbanova / Intursa)',
+      pt: 'Torre Begonias, The Westin Lima e Complexos La Rambla (Urbanova / Intursa)',
+      en: 'Begonias Tower, The Westin Lima & La Rambla (Urbanova / Intursa)'
+    },
+    description: {
+      es: 'Proyectos emblemáticos de arquitectura corporativa, hotelería cinco estrellas y centros comerciales de gran formato en Lima, ejecutados bajo los más exigentes estándares sísmicos y de sostenibilidad.',
+      pt: 'Empreendimentos emblemáticos de arquitetura corporativa, hotelaria cinco estrelas e centros comerciais em Lima, construídos sob rigorosos padrões sísmicos e ESG.',
+      en: 'Landmark corporate towers, five-star hospitality, and mixed-use commercial hubs in Lima delivered under strict seismic and sustainability benchmarks.'
+    }
+  },
+  {
+    id: 'breca-salud-banca',
+    partnerId: 'grupo-breca',
+    partnerName: 'Grupo Breca',
+    category: 'industria',
+    photo: 'assets/partners/grupo-breca/proj-3.jpg',
+    photoIdx: 2,
+    contactTopicIdx: 1,
+    location: { es: 'Lima y operaciones regionales', pt: 'Lima e operações regionais', en: 'Lima & Regional Operations' },
+    impact: { es: '+130 años · Salud, Minería y Banca', pt: '+130 anos · Saúde, Mineração e Banca', en: '130+ Years · Healthcare, Mining & Banking' },
+    title: {
+      es: 'Infraestructura Hospitalaria Clínica Internacional y Respaldo Corporativo',
+      pt: 'Infraestrutura Hospitalar Clínica Internacional e Solidez Corporativa',
+      en: 'Clínica Internacional Healthcare & Institutional Backing'
+    },
+    description: {
+      es: 'Infraestructura médica de alta complejidad junto a operaciones líderes en minería (Minsur/Marcobre), seguros (Rímac) y finanzas (BBVA Perú), consolidando capacidad técnica y financiera OxI.',
+      pt: 'Infraestrutura hospitalar de alta complexidade aliada à liderança em mineração (Minsur/Marcobre), seguros (Rímac) e finanças (BBVA Perú), ampliando a capacidade OxI.',
+      en: 'High-complexity hospital infrastructure alongside flagship mining (Minsur/Marcobre), insurance (Rímac), and banking (BBVA Perú) leadership.'
+    }
   }
 ];

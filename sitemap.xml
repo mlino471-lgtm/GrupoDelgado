@@ -14,34 +14,77 @@
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/obras/hero.webp</image:loc>
       <image:title>Grupo Delgado — Infraestructura y Obra Pública en el Perú</image:title>
+      <image:caption>Ejecución de proyectos viales, saneamiento, energía e infraestructura crítica en Perú y Latinoamérica.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/cyel/proj-1.jpg</image:loc>
-      <image:title>CYEL — Complejo vial e infraestructura carretera</image:title>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/cyel/proj-2.jpg</image:loc>
+      <image:title>CYEL — Viaductos y Distribuidor Vial Nextlalpan (Edomex)</image:title>
+      <image:caption>Construcción de distribuidores viales de gran envergadura, trabes presforzadas y accesos carreteros de alta capacidad.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/cyel/proj-7.jpg</image:loc>
+      <image:title>CYEL — Entronque Carretero Iluminado El Molinito</image:title>
+      <image:caption>Modernización vial con pavimentación pesada, señalización nocturna y seguridad en corredores metropolitanos.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/quantum/proj-1.jpg</image:loc>
-      <image:title>Quantum — Oxidación avanzada para tratamiento de aguas y efluentes</image:title>
+      <image:title>Quantum — Ingeniería Hidráulica y Oxidación Avanzada (POCS)</image:title>
+      <image:caption>Plantas modulares de oxidación avanzada para remediación y tratamiento de aguas y efluentes industriales.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/quantum/proj-5.jpg</image:loc>
+      <image:title>Quantum — Seguridad Hídrica y Saneamiento de Efluentes</image:title>
+      <image:caption>Sistemas de depuración avanzada para cumplimiento ambiental y continuidad operativa industrial.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/general-water/proj-1.jpg</image:loc>
-      <image:title>General Water — Sistema de reúso MBR en Iguatemi Campinas</image:title>
+      <image:title>General Water — Sistema de Reúso MBR en Iguatemi Campinas</image:title>
+      <image:caption>Estación de tratamiento de aguas con biorreactores de membrana para reúso corporativo y comercial sin CAPEX inicial.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/general-water/proj-7.jpg</image:loc>
+      <image:title>General Water — Planta de Agua Potable y Reúso On-Site</image:title>
+      <image:caption>Tanques de almacenamiento, bombeo automatizado y operación integral BOT de agua tratada para grandes consumidores.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/hightech/proj-2.jpg</image:loc>
-      <image:title>HighTech Solutions — Infraestructura de redes y CFTV empresarial</image:title>
+      <image:title>HighTech Solutions — Seguridad Electrónica y CFTV Empresarial</image:title>
+      <image:caption>Implementación de videovigilancia IP, analítica inteligente, control de acceso y monitoreo corporativo 24/7.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/hightech/proj-3.jpg</image:loc>
+      <image:title>HighTech Solutions — Infraestructura de TI, Redes y Data Centers</image:title>
+      <image:caption>Cableado estructurado, fibra óptica, cuartos técnicos, virtualización y soporte gestionado de misión crítica.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-romero/proj-1.jpg</image:loc>
       <image:title>Grupo Romero — Terminal Internacional del Sur (Puerto de Matarani)</image:title>
+      <image:caption>Infraestructura portuaria concesionada, muelles graneleros y logística marítima de gran escala en el sur del Perú.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-romero/proj-5.jpg</image:loc>
+      <image:title>Grupo Romero — Energía Renovable y Logística Multimodal</image:title>
+      <image:caption>Operación portuaria, almacenamiento estratégico y proyectos energéticos para cadenas de suministro industriales.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-gloria/proj-4.jpg</image:loc>
       <image:title>Grupo Gloria — Planta Cementera Yura en Arequipa</image:title>
+      <image:caption>Complejo industrial de cemento, concreto y materiales constructivos para infraestructura nacional y regional.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-gloria/proj-5.jpg</image:loc>
+      <image:title>Grupo Gloria — Complejos Agroindustriales y Logísticos</image:title>
+      <image:caption>Plantas industriales automatizadas, centros de distribución y generación energética en el Perú y Latinoamérica.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-breca/proj-1.jpg</image:loc>
       <image:title>Grupo Breca — Complejo Begonias y The Westin Lima (Urbanova / Intursa)</image:title>
+      <image:caption>Desarrollo inmobiliario corporativo, hotelería de gran formato y edificios emblemáticos de uso mixto en Lima.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-breca/proj-3.jpg</image:loc>
+      <image:title>Grupo Breca — Infraestructura de Salud, Banca y Minería Sostenible</image:title>
+      <image:caption>Red hospitalaria, financiera y operaciones industriales de alto estándar en el Perú.</image:caption>
     </image:image>
   </url>
   <url>

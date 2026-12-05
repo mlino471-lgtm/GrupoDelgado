@@ -1,25 +1,31 @@
 window.I18N_DATA = {
   es: {
-    metaTitle: 'Grupo Delgado — Grupo constructor, infraestructura y Obras por Impuestos en el Perú',
-    metaDescription: 'Constructoras y aliados estratégicos de México, Brasil y Perú (CYEL, Quantum, General Water, HighTech, Grupo Romero, Grupo Gloria y Grupo Breca) para carreteras, agua, hospitales y Obras por Impuestos (Ley 29230) en el Perú.',
+    metaTitle: 'Grupo Delgado | Constructora, Proyectos de Infraestructura y Obras por Impuestos en el Perú',
+    metaDescription: 'Cotice y estructure proyectos de carreteras, puentes, plantas de agua MBR, oxidación avanzada POCS, seguridad electrónica CFTV, hospitales y Obras por Impuestos (Ley 29230) en el Perú con 7 socios líderes de México, Brasil y Perú.',
     skip: 'Ir al contenido',
     nav: {
       group: 'El grupo',
       partners: 'Socios y Aliados',
+      projects: 'Proyectos',
       works: 'Obras',
       capabilities: 'Capacidades',
       tenders: 'Licitaciones',
-      contactBtn: 'Contactar al grupo',
+      contactBtn: 'Solicitar propuesta',
       menuLabel: 'Menú'
     },
     hero: {
-      eyebrow: 'Infraestructura · Saneamiento · Tecnología · OxI en el Perú',
-      title: 'Grupo constructor para el Perú',
-      lead: 'Constructoras, empresas tecnológicas y grupos aliados de México, Brasil y Perú integrados para licitar y ejecutar obra pública y Obras por Impuestos (Ley 29230).',
-      ctaPrimary: 'Conocer socios y aliados',
-      ctaSecondary: 'Contactar al grupo',
+      eyebrow: 'Infraestructura · Saneamiento · Seguridad TI · OxI en el Perú',
+      title: 'Grupo constructor y aliados para el Perú',
+      lead: 'Constructoras, ingeniería hidráulica, seguridad electrónica CFTV y grupos empresariales de México, Brasil y Perú integrados para licitar y ejecutar obra pública y Obras por Impuestos (Ley 29230).',
+      ctaPrimary: 'Explorar 14 proyectos reales',
+      ctaSecondary: 'Solicitar reunión o consorcio',
       stripLabel: 'Ecosistema de socios y aliados estratégicos:',
-      scrollCue: 'Deslizar para explorar'
+      scrollCue: 'Deslizar para explorar',
+      glassCards: [
+        ['7 Socios Estratégicos', 'CYEL, Quantum, General Water, HighTech, Romero, Gloria y Breca'],
+        ['43 Fotos · 14 Casos', 'Obras viales, agua MBR/POCS, CFTV TI, puertos, cemento y salud'],
+        ['Ley 29230 · Ley 32069', 'Licitaciones públicas, APP, G2G y Obras por Impuestos en el Perú']
+      ]
     },
     marquee: {
       label: 'Red de socios y aliados estratégicos'
@@ -42,8 +48,8 @@ window.I18N_DATA = {
       lead: 'Empresas de infraestructura vial, saneamiento, ingeniería hidráulica, tecnología TI y grandes conglomerados peruanos que integran la capacidad técnica y financiera del grupo.',
       stats: [
         ['7', 'socios y aliados integrados'],
-        ['39', 'fotos de proyectos y operaciones'],
-        ['3', 'países (Perú, Brasil y México)'],
+        ['43', 'fotos reales de proyectos'],
+        ['14', 'casos destacados en vitrina'],
         ['360°', 'obra civil, agua, TI y OxI']
       ],
       filters: {
@@ -66,14 +72,29 @@ window.I18N_DATA = {
       nextPhoto: 'Siguiente foto',
       galleryTitle: 'Galería expositora de proyectos',
       galleryLead: 'Explore fotografías reales de carreteras, puentes, plantas de agua, infraestructura TI y complejos corporativos e industriales de nuestros socios.',
-      galleryAll: 'Todos (39)',
-      galleryShowAll: 'Ver todas las 39 fotos',
+      galleryAll: 'Todos (43)',
+      galleryShowAll: 'Ver todas las 43 fotos',
       galleryShowLess: 'Mostrar vista compacta',
       modalHighlightsTitle: 'Especialidades clave',
       modalProjectsTitle: 'Proyectos y marcas de referencia',
       modalPrev: 'Foto anterior',
       modalNext: 'Siguiente foto',
       modalClose: 'Cerrar ventana'
+    },
+    projectsShowcase: {
+      badge: 'Casos y Proyectos Comprobados',
+      title: 'Proyectos ejecutados por nuestros socios',
+      lead: 'Conozca soluciones reales en carreteras, puentes, tratamiento y reúso de agua, seguridad electrónica CFTV, infraestructura TI, puertos y complejos corporativos listas para replicarse en el Perú.',
+      filters: {
+        all: 'Todos (14)',
+        vial: 'Carreteras y Puentes',
+        agua: 'Agua y Saneamiento',
+        ti: 'CFTV y Infraestructura TI',
+        industria: 'Puertos, Cemento y Salud'
+      },
+      ctaSimilar: 'Solicitar proyecto similar',
+      ctaPhoto: 'Ampliar foto',
+      inquiryTemplate: 'Hola, deseo recibir información técnica y comercial sobre un proyecto similar a "{title}" ({partner}).'
     },
     servicios: {
       title: 'Obras que ejecuta el grupo en el Perú',
@@ -239,26 +260,32 @@ window.I18N_DATA = {
     }
   },
   pt: {
-    metaTitle: 'Grupo Delgado — Grupo construtor, infraestrutura e Obras por Impuestos no Peru',
-    metaDescription: 'Construtoras e parceiros estratégicos do México, Brasil e Peru (CYEL, Quantum, General Water, HighTech, Grupo Romero, Grupo Gloria e Grupo Breca) para rodovias, saneamento, hospitais e Obras por Impuestos no Peru.',
+    metaTitle: 'Grupo Delgado | Construtora, Projetos de Infraestrutura e Obras por Impuestos no Peru',
+    metaDescription: 'Estruture projetos de rodovias, pontes, estações de água MBR, oxidação avançada POCS, segurança eletrônica CFTV, TI, hospitais e Obras por Impuestos no Peru com 7 parceiros líderes do México, Brasil e Peru.',
     skip: 'Ir para o conteúdo',
     nav: {
       group: 'O grupo',
       partners: 'Parceiros',
+      projects: 'Projetos',
       works: 'Obras',
       capabilities: 'Capacidades',
       tenders: 'Licitações',
-      contactBtn: 'Falar com o grupo',
+      contactBtn: 'Solicitar proposta',
       menuLabel: 'Menu'
     },
     hero: {
-      eyebrow: 'Infraestrutura · Saneamento · Tecnologia · OxI no Peru',
-      title: 'Grupo construtor para o Peru',
-      lead: 'Construtoras, empresas de tecnologia e grupos parceiros do México, Brasil e Peru integrados para licitar e executar obras públicas e Obras por Impuestos (Lei 29230).',
-      ctaPrimary: 'Conhecer parceiros',
-      ctaSecondary: 'Falar com o grupo',
+      eyebrow: 'Infraestrutura · Saneamento · Segurança TI · OxI no Peru',
+      title: 'Grupo construtor e parceiros para o Peru',
+      lead: 'Construtoras, engenharia hídrica, segurança eletrônica CFTV e grandes grupos do México, Brasil e Peru integrados para licitar e executar obras públicas e Obras por Impuestos (Lei 29230).',
+      ctaPrimary: 'Explorar 14 projetos reais',
+      ctaSecondary: 'Solicitar reunião ou consórcio',
       stripLabel: 'Ecossistema de parceiros e aliados estratégicos:',
-      scrollCue: 'Role para explorar'
+      scrollCue: 'Role para explorar',
+      glassCards: [
+        ['7 Parceiros Estratégicos', 'CYEL, Quantum, General Water, HighTech, Romero, Gloria e Breca'],
+        ['43 Fotos · 14 Casos', 'Obras viárias, água MBR/POCS, CFTV TI, portos, cimento e saúde'],
+        ['Lei 29230 · Lei 32069', 'Licitações públicas, PPPs, G2G e Obras por Impuestos no Peru']
+      ]
     },
     marquee: {
       label: 'Rede de parceiros e aliados estratégicos'
@@ -281,8 +308,8 @@ window.I18N_DATA = {
       lead: 'Empresas de infraestrutura viária, água e saneamento, engenharia química, tecnologia de TI e grandes conglomerados peruanos que sustentam a capacidade técnica e financeira do grupo.',
       stats: [
         ['7', 'parceiros e aliados integrados'],
-        ['39', 'fotos de projetos e operações'],
-        ['3', 'países (Peru, Brasil e México)'],
+        ['43', 'fotos reais de projetos'],
+        ['14', 'casos em destaque na vitrine'],
         ['360°', 'obra civil, água, TI e OxI']
       ],
       filters: {
@@ -305,14 +332,29 @@ window.I18N_DATA = {
       nextPhoto: 'Próxima foto',
       galleryTitle: 'Galeria expositora de projetos',
       galleryLead: 'Explore registros reais de rodovias, pontes, estações de tratamento de água, infraestrutura de TI e complexos industriais e corporativos dos nossos parceiros.',
-      galleryAll: 'Todos (39)',
-      galleryShowAll: 'Ver todas as 39 fotos',
+      galleryAll: 'Todos (43)',
+      galleryShowAll: 'Ver todas as 43 fotos',
       galleryShowLess: 'Mostrar menos fotos',
       modalHighlightsTitle: 'Especialidades principais',
       modalProjectsTitle: 'Projetos e empresas de referência',
       modalPrev: 'Foto anterior',
       modalNext: 'Próxima foto',
       modalClose: 'Fechar janela'
+    },
+    projectsShowcase: {
+      badge: 'Casos e Projetos Comprovados',
+      title: 'Projetos executados pelos nossos parceiros',
+      lead: 'Conheça soluções reais em rodovias, pontes, tratamento e reúso de água, segurança eletrônica CFTV, infraestrutura de TI, portos e complexos corporativos prontas para o mercado peruano.',
+      filters: {
+        all: 'Todos (14)',
+        vial: 'Rodovias e Pontes',
+        agua: 'Água e Saneamento',
+        ti: 'CFTV e Infraestrutura TI',
+        industria: 'Portos, Cimento e Saúde'
+      },
+      ctaSimilar: 'Solicitar projeto semelhante',
+      ctaPhoto: 'Ampliar foto',
+      inquiryTemplate: 'Olá, gostaria de receber informações técnicas e comerciais sobre um projeto semelhante a "{title}" ({partner}).'
     },
     servicios: {
       title: 'Obras executadas pelo grupo no Peru',
@@ -478,26 +520,32 @@ window.I18N_DATA = {
     }
   },
   en: {
-    metaTitle: 'Grupo Delgado — Construction Group, Infrastructure & Obras por Impuestos in Peru',
-    metaDescription: 'Construction contractors and strategic partners from Mexico, Brazil, and Peru (CYEL, Quantum, General Water, HighTech, Grupo Romero, Grupo Gloria & Grupo Breca) delivering highways, water, hospitals & OxI in Peru.',
+    metaTitle: 'Grupo Delgado | Infrastructure Contractors, Case Studies & Obras por Impuestos in Peru',
+    metaDescription: 'Partner with top contractors from Mexico, Brazil & Peru (CYEL, Quantum, General Water, HighTech, Romero, Gloria & Breca) for highways, MBR water reuse, CCTV/IT & Obras por Impuestos in Peru.',
     skip: 'Skip to content',
     nav: {
       group: 'The Group',
       partners: 'Partners',
-      works: 'Projects',
+      projects: 'Projects',
+      works: 'Sectors',
       capabilities: 'Capabilities',
       tenders: 'Tenders',
-      contactBtn: 'Contact the Group',
+      contactBtn: 'Request Proposal',
       menuLabel: 'Menu'
     },
     hero: {
-      eyebrow: 'Infrastructure · Water Engineering · Technology · OxI in Peru',
-      title: 'Construction group built for Peru',
-      lead: 'Contractors, water & IT specialists, and corporate conglomerates from Mexico, Brazil, and Peru aligned to bid and deliver public works and Obras por Impuestos (Law 29230).',
-      ctaPrimary: 'Explore partners',
-      ctaSecondary: 'Contact the Group',
+      eyebrow: 'Infrastructure · Water Engineering · Electronic Security & IT · OxI Peru',
+      title: 'Construction group & partners built for Peru',
+      lead: 'Contractors, water engineering, CCTV & IT specialists, and flagship Peruvian conglomerates aligned to bid and deliver public infrastructure and Obras por Impuestos (Law 29230).',
+      ctaPrimary: 'Explore 14 real projects',
+      ctaSecondary: 'Schedule a meeting',
       stripLabel: 'Strategic partner & corporate alliance ecosystem:',
-      scrollCue: 'Scroll to explore'
+      scrollCue: 'Scroll to explore',
+      glassCards: [
+        ['7 Strategic Partners', 'CYEL, Quantum, General Water, HighTech, Romero, Gloria & Breca'],
+        ['43 Photos · 14 Cases', 'Highways, MBR/POCS water, CCTV & IT, ports, cement & healthcare'],
+        ['Law 29230 · Law 32069', 'Public tenders, PPPs, G2G & Obras por Impuestos across Peru']
+      ]
     },
     marquee: {
       label: 'Strategic partners and corporate alliance network'
@@ -520,8 +568,8 @@ window.I18N_DATA = {
       lead: 'Civil infrastructure contractors, advanced water treatment specialists, enterprise IT engineering, and flagship Peruvian conglomerates backing the group.',
       stats: [
         ['7', 'integrated partners & allies'],
-        ['39', 'project & operation photos'],
-        ['3', 'countries (Peru, Brazil & Mexico)'],
+        ['43', 'verified project photos'],
+        ['14', 'featured case studies'],
         ['360°', 'civil works, water, IT & OxI']
       ],
       filters: {
@@ -544,14 +592,29 @@ window.I18N_DATA = {
       nextPhoto: 'Next photo',
       galleryTitle: 'Partner project photo showcase',
       galleryLead: 'Browse real-world highways, bridges, water reclamation plants, IT infrastructure, and industrial complexes across our partner network.',
-      galleryAll: 'All (39)',
-      galleryShowAll: 'Show all 39 photos',
+      galleryAll: 'All (43)',
+      galleryShowAll: 'Show all 43 photos',
       galleryShowLess: 'Show compact view',
       modalHighlightsTitle: 'Core capabilities',
       modalProjectsTitle: 'Reference projects & operating brands',
       modalPrev: 'Previous photo',
       modalNext: 'Next photo',
       modalClose: 'Close dialog'
+    },
+    projectsShowcase: {
+      badge: 'Proven Track Record',
+      title: 'Projects delivered by our partners',
+      lead: 'Explore real-world highways, bridges, water reclamation plants, IP CCTV & IT infrastructure, ports, and commercial complexes ready for deployment in Peru.',
+      filters: {
+        all: 'All (14)',
+        vial: 'Highways & Bridges',
+        agua: 'Water & Sanitation',
+        ti: 'CCTV & IT Infrastructure',
+        industria: 'Ports, Cement & Health'
+      },
+      ctaSimilar: 'Request similar project',
+      ctaPhoto: 'Expand photo',
+      inquiryTemplate: 'Hello, I would like technical and commercial details regarding a project similar to "{title}" ({partner}).'
     },
     servicios: {
       title: 'Public works delivered in Peru',
