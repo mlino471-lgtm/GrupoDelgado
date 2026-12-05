@@ -270,47 +270,47 @@ window.PARTNERS_DATA = [
     logoBg: '#000000',
     logoScale: 'tall',
     summary: {
-      es: 'Especialista en desarrollo de sistemas a medida, consultoría TI corporativa, redes Cisco/Fortinet, ciberseguridad, respaldo en nube y plataformas de gestión para operaciones de campo.',
-      pt: 'Especialista em sistemas e portais sob medida, consultoria de TI corporativa, redes Cisco/Fortinet, cibersegurança, backup Veeam/Acronis e softwares de gestão (Gire Mais, Agend+, ATEND+).',
-      en: 'Custom software engineering, corporate IT consulting, Cisco/Fortinet networking, cybersecurity, Veeam/Acronis backup, CCTV infrastructure, and management platforms.'
+      es: 'Especialista en seguridad electrónica, sistemas de CFTV, infraestructura de TI corporativa, redes Cisco/Fortinet, ciberseguridad, respaldo Veeam/Acronis y desarrollo de sistemas a medida.',
+      pt: 'Especialista em segurança eletrônica, CFTV, infraestrutura de TI corporativa, redes Cisco/Fortinet, cibersegurança, backup Veeam/Acronis e desenvolvimento de sistemas sob medida.',
+      en: 'Specialist in electronic security, CCTV surveillance, enterprise IT infrastructure, Cisco/Fortinet networking, cybersecurity, Veeam/Acronis backup, and custom corporate software.'
     },
     highlights: {
-      es: ['Sistemas y portales a medida', 'Redes Cisco & Fortinet', 'Ciberseguridad y CFTV'],
-      pt: ['Sistemas sob medida', 'Redes Cisco & Fortinet', 'Cibersegurança e CFTV'],
-      en: ['Custom software', 'Cisco & Fortinet networks', 'Cybersecurity & CCTV']
+      es: ['Seguridad electrónica y CFTV', 'Infraestructura de TI', 'Redes y ciberseguridad'],
+      pt: ['Segurança eletrônica e CFTV', 'Infraestrutura de TI', 'Redes e cibersegurança'],
+      en: ['Electronic security & CCTV', 'IT infrastructure', 'Networks & cybersecurity']
     },
     keyProjects: {
       es: [
-        'Desarrollo de plataformas propias de gestión (Gire Mais, Agend+, ATEND+)',
-        'Arquitectura de redes seguras, firewall Fortinet y seguridad Kaspersky/Bitdefender',
-        'Infraestructura TI, CFTV y continuidad operativa para clientes corporativos en Brasil'
+        'Proyectos de seguridad electrónica, control de acceso y monitoreo CFTV IP de alta disponibilidad',
+        'Infraestructura de TI corporativa, redes Cisco/Fortinet, servidores y respaldo Veeam/Acronis',
+        'Desarrollo de sistemas a medida y plataformas propias de gestión (Gire Mais, Agend+, ATEND+)'
       ],
       pt: [
-        'Desenvolvimento de plataformas próprias de gestão (Gire Mais, Agend+, ATEND+)',
-        'Arquitetura de redes seguras, firewall Fortinet e proteção Kaspersky/Bitdefender',
-        'Infraestrutura de TI, CFTV corporativo e continuidade de negócios no Brasil'
+        'Projetos de segurança eletrônica, controle de acesso e monitoramento CFTV IP corporativo',
+        'Infraestrutura de TI corporativa, redes Cisco/Fortinet, servidores e backup Veeam/Acronis',
+        'Desenvolvimento de sistemas sob medida e plataformas próprias de gestão (Gire Mais, Agend+, ATEND+)'
       ],
       en: [
-        'Proprietary business management platforms (Gire Mais, Agend+, ATEND+)',
-        'Enterprise network architecture with Fortinet, Cisco, Kaspersky & Bitdefender',
-        'IT infrastructure, corporate CCTV, and Veeam/Acronis disaster recovery'
+        'Electronic security systems, access control, and enterprise IP CCTV surveillance',
+        'Corporate IT infrastructure, Cisco/Fortinet networking, servers, and Veeam/Acronis backup',
+        'Custom enterprise software and proprietary management platforms (Gire Mais, Agend+, ATEND+)'
       ]
     },
     photos: [
+      {
+        src: 'assets/partners/hightech/proj-2.jpg',
+        caption: {
+          es: 'Seguridad electrónica, infraestructura de redes y monitoreo CFTV empresarial',
+          pt: 'Segurança eletrônica, infraestrutura de redes e monitoramento CFTV corporativo',
+          en: 'Electronic security, network infrastructure, and enterprise CCTV monitoring'
+        }
+      },
       {
         src: 'assets/partners/hightech/proj-1.jpg',
         caption: {
           es: 'Arquitectura de sistemas, ingeniería web y consultoría TI corporativa',
           pt: 'Arquitetura de sistemas sob medida e consultoria de TI corporativa',
           en: 'Custom software architecture and enterprise IT consulting'
-        }
-      },
-      {
-        src: 'assets/partners/hightech/proj-2.jpg',
-        caption: {
-          es: 'Infraestructura de redes, fibra y monitoreo CFTV empresarial',
-          pt: 'Infraestrutura de redes corporativas e monitoramento CFTV',
-          en: 'Corporate network infrastructure and CCTV monitoring'
         }
       },
       {
@@ -325,7 +325,7 @@ window.PARTNERS_DATA = [
         src: 'assets/partners/hightech/proj-4.jpg',
         caption: {
           es: 'Soporte técnico preventivo y mantenimiento de infraestructura TI',
-          pt: 'Suporte técnico preventivo e manutenção de servidores e estações',
+          pt: 'Suporte técnico preventivo e manutenção de infraestrutura de TI',
           en: 'Preventive technical support and IT infrastructure maintenance'
         }
       },
