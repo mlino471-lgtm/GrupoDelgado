@@ -10,9 +10,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Constructora mexicana con más de 27 años ejecutando carreteras, puentes vehiculares, viaductos, entronques y redes de electrificación. En 2026 inició operaciones internacionales en el Perú.',
-      pt: 'Construtora mexicana com mais de 27 anos na execução de rodovias, pontes veiculares, viadutos, trevos e redes de eletrificação. Em 2026 iniciou operações internacionais no Peru.',
-      en: 'Mexican civil contractor with 27+ years building highways, vehicular bridges, viaducts, interchanges, and electrical infrastructure, expanding into Peru in 2026.'
+      es: 'Constructora mexicana (+27 años) especializada en carreteras, puentes, viaductos y electrificación; operativa en el Perú desde 2026.',
+      pt: 'Construtora mexicana (+27 anos) especializada em rodovias, pontes, viadutos e eletrificação; operando no Peru desde 2026.',
+      en: 'Mexican contractor (27+ yrs) specialized in highways, bridges, viaducts, and electrification; operating in Peru since 2026.'
     },
     highlights: {
       es: ['Carreteras y viaductos', 'Puentes vehiculares', 'Electrificación vial'],
@@ -117,9 +117,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Desarrolla tecnologías propietarias de oxidación avanzada (POCS y Oxígeno Cuántico) para potabilización de agua y tratamiento de efluentes con rigor científico y seguridad sanitaria.',
-      pt: 'Desenvolve tecnologias proprietárias de oxidação avançada (POCS e Oxigênio Quântico) para tratamento e requalificação de águas e efluentes com segurança sanitária e ambiental.',
-      en: 'Develops proprietary advanced oxidation technologies (POCS & Quantum Oxygen) for water purification and wastewater treatment with high operational and environmental efficiency.'
+      es: 'Ingeniería química con oxidación avanzada (POCS y Oxígeno Cuántico) para potabilización de agua y tratamiento de efluentes.',
+      pt: 'Engenharia química com oxidação avançada (POCS e Oxigênio Quântico) para água potável e tratamento de efluentes.',
+      en: 'Chemical engineering with advanced oxidation (POCS & Quantum Oxygen) for potable water and wastewater treatment.'
     },
     highlights: {
       es: ['Oxidación avanzada (POCS)', 'Oxígeno cuántico', 'Seguridad hídrica'],
@@ -197,9 +197,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: true,
     logoBg: '#0B2A3C',
     summary: {
-      es: 'Empresa privada brasileña de saneamiento fundada en 2000. Financia, implanta y opera plantas de agua potable (ETA), tratamiento de efluentes (ETE) y reúso (MBR) para grandes complejos.',
-      pt: 'Empresa brasileira de saneamento privado fundada em 2000. Investe, implanta e opera estações de água potável (ETA), tratamento de esgoto (ETE) e reúso avançado (MBR) para grandes clientes.',
-      en: 'Brazilian private water utility founded in 2000. Finances, builds, and operates potable water plants, sewage treatment, and MBR water reuse systems for major complexes.'
+      es: 'Saneamiento privado desde 2000: financia, implanta y opera plantas ETA, ETE y reúso MBR sin inversión inicial del cliente.',
+      pt: 'Saneamento privado desde 2000: financia, implanta e opera estações ETA, ETE e reúso MBR sem CAPEX inicial do cliente.',
+      en: 'Private water utility since 2000: finances, builds, and operates ETA, ETE, and MBR water reuse plants on-site.'
     },
     highlights: {
       es: ['Plantas de agua (ETA)', 'Reúso por membranas MBR', 'Modelo BOOT / inversión propia'],
@@ -302,9 +302,9 @@ window.PARTNERS_DATA = [
     logoBg: '#000000',
     logoScale: 'tall',
     summary: {
-      es: 'Especialista en seguridad electrónica, sistemas de CFTV, infraestructura de TI corporativa, redes Cisco/Fortinet, ciberseguridad, respaldo Veeam/Acronis y desarrollo de sistemas a medida.',
-      pt: 'Especialista em segurança eletrônica, CFTV, infraestrutura de TI corporativa, redes Cisco/Fortinet, cibersegurança, backup Veeam/Acronis e desenvolvimento de sistemas sob medida.',
-      en: 'Specialist in electronic security, CCTV surveillance, enterprise IT infrastructure, Cisco/Fortinet networking, cybersecurity, Veeam/Acronis backup, and custom corporate software.'
+      es: 'Especialista en seguridad electrónica, CFTV IP, infraestructura de TI corporativa, redes Cisco/Fortinet, ciberseguridad y sistemas a medida.',
+      pt: 'Especialista em segurança eletrônica, CFTV IP, infraestrutura de TI corporativa, redes Cisco/Fortinet, cibersegurança e software sob medida.',
+      en: 'Specialist in electronic security, IP CCTV, enterprise IT infrastructure, Cisco/Fortinet networks, cybersecurity, and custom software.'
     },
     highlights: {
       es: ['Seguridad electrónica y CFTV', 'Infraestructura de TI', 'Redes y ciberseguridad'],
@@ -390,9 +390,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Uno de los conglomerados empresariales más tradicionales del Perú (1893), con operaciones en logística e infraestructura portuaria (Ransa, Tisur), energía (Primax), consumo (Alicorp) y finanzas.',
-      pt: 'Um dos maiores e mais tradicionais conglomerados do Peru (1893), atuando em logística e infraestrutura portuária (Ransa, Tisur), energia (Primax), consumo (Alicorp), agroindústria e finanças.',
-      en: 'One of Peru’s largest business conglomerates (est. 1893), spanning port & logistics infrastructure (Ransa, Tisur), energy (Primax), consumer goods (Alicorp), agribusiness, and finance.'
+      es: 'Conglomerado peruano (1893) líder en logística portuaria (Tisur, Ransa), energía (Primax), consumo (Alicorp) y financiamiento OxI.',
+      pt: 'Conglomerado peruano (1893) líder em logística portuária (Tisur, Ransa), energia (Primax), consumo (Alicorp) e financiamento OxI.',
+      en: 'Peruvian conglomerate (1893) leading in port logistics (Tisur, Ransa), energy (Primax), consumer goods (Alicorp), and OxI financing.'
     },
     highlights: {
       es: ['Puertos y logística (Tisur · Ransa)', 'Consumo y agroindustria', 'Capacidad financiera OxI'],
@@ -470,9 +470,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Conglomerado industrial de capitales peruanos presente en siete países de América. Opera en alimentos, cemento y materiales de construcción (Yura), agroindustria, papelería y logística.',
-      pt: 'Conglomerado industrial de capital peruano presente em sete países das Américas. Atua em alimentos, cimento e materiais de construção (Yura), agroindústria, papel/embalagens e logística.',
-      en: 'Peruvian industrial conglomerate operating across seven countries in the Americas in dairy & foods, cement & building materials (Yura), agribusiness, packaging, and logistics.'
+      es: 'Conglomerado peruano presente en 7 países en cemento y concreto (Yura), alimentos, agroindustria y logística industrial.',
+      pt: 'Conglomerado peruano presente em 7 países em cimento e concreto (Yura), alimentos, agroindústria e logística industrial.',
+      en: 'Peruvian industrial conglomerate across 7 countries in cement and concrete (Yura), food processing, agribusiness, and logistics.'
     },
     highlights: {
       es: ['Cemento y construcción (Yura)', 'Complejos agroindustriales', 'Presencia en 7 países'],
@@ -558,9 +558,9 @@ window.PARTNERS_DATA = [
     logoDarkBg: false,
     logoBg: '#ffffff',
     summary: {
-      es: 'Conglomerado peruano con más de 130 años de historia en América Latina. Lidera en desarrollo inmobiliario (Urbanova), hotelería (Intursa), salud (Clínica Internacional), minería (Minsur) y banca.',
-      pt: 'Conglomerado peruano com mais de 130 anos na América Latina. Lidera em desenvolvimento imobiliário (Urbanova), hotelaria (Intursa), saúde (Clínica Internacional), mineração (Minsur) e finanças.',
-      en: 'Peruvian conglomerate with over 130 years across Latin America, leading in real estate (Urbanova), hospitality (Intursa), healthcare (Clínica Internacional), mining (Minsur), and finance.'
+      es: 'Conglomerado peruano (+130 años) líder en inmobiliaria (Urbanova), hotelería (Intursa), salud (Clínica Internacional), minería y banca.',
+      pt: 'Conglomerado peruano (+130 anos) líder em imobiliário (Urbanova), hotelaria (Intursa), saúde (Clínica Internacional), mineração e finanças.',
+      en: 'Peruvian conglomerate (130+ yrs) leading in real estate (Urbanova), hospitality (Intursa), healthcare (Clínica Internacional), mining, and banking.'
     },
     highlights: {
       es: ['Inmobiliaria y hoteles (Urbanova)', 'Infraestructura hospitalaria', 'Minería, banca y OxI'],
@@ -646,9 +646,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Nextlalpan Vehicular Bridge & High-Capacity Viaducts'
     },
     description: {
-      es: 'Ingeniería estructural y construcción de puentes vehiculares de gran luz, pilotes profundos y superestructuras de concreto para conectar corredores logísticos de tráfico pesado con cumplimiento estricto de plazos.',
-      pt: 'Engenharia estrutural e construção de pontes veiculares de grande vão, fundações profundas e superestruturas de concreto para conectar corredores logísticos pesados com entrega no prazo.',
-      en: 'Structural engineering and construction of long-span vehicular bridges and concrete superstructures connecting heavy-freight corridors on schedule.'
+      es: 'Puentes vehiculares de gran luz y cimentaciones profundas para corredores logísticos de tráfico pesado.',
+      pt: 'Pontes veiculares de grande vão e fundações profundas para corredores logísticos pesados.',
+      en: 'Long-span vehicular bridges and deep foundations built for heavy-freight highway corridors.'
     }
   },
   {
@@ -667,9 +667,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'El Molinito Highway Complex & Bypass Corridors'
     },
     description: {
-      es: 'Ejecución integral de distribuidores viales, entronques en desnivel, pavimentación asfáltica y electrificación vial para descongestionar nodos metropolitanos y optimizar el tránsito interregional.',
-      pt: 'Execução completa de distribuidores viários, trevos em desnível, pavimentação asfáltica e eletrificação viária para destravar nós metropolitanos e acelerar o tráfego regional.',
-      en: 'Turnkey grade-separated interchanges, asphalt paving, and road electrification designed to decongest metropolitan junctions and regional freight routes.'
+      es: 'Distribuidores viales en desnivel, pavimentación asfáltica e iluminación carretera para nodos metropolitanos.',
+      pt: 'Trevos viários em desnível, pavimentação asfáltica e eletrificação rodoviária para eixos metropolitanos.',
+      en: 'Grade-separated interchanges, asphalt paving, and road lighting for metropolitan corridors.'
     }
   },
   {
@@ -688,9 +688,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'POCS Advanced Oxidation for Water & Effluent Plants'
     },
     description: {
-      es: 'Aplicación de Poli Óxido de Cloro y Silicio (POCS) y Oxígeno Cuántico para eliminar carga orgánica, color, olor y microorganismos resistentes, elevando la eficiencia operativa de ETAs y ETEs.',
-      pt: 'Aplicação de Poli Óxido de Cloro e Silício (POCS) e Oxigênio Quântico para remover carga orgânica, odor e patógenos resistentes, elevando o desempenho operacional de ETAs e ETEs.',
-      en: 'Application of Poly Chlorine Silicon Oxide (POCS) and Quantum Oxygen to remove organic load, odor, and resilient pathogens across potable and wastewater plants.'
+      es: 'Tratamiento por Poli Óxido de Cloro y Silicio (POCS) para remover carga orgánica, olor y patógenos en ETAs y ETEs.',
+      pt: 'Tratamento com Poli Óxido de Cloro e Silício (POCS) para remover carga orgânica, odor e patógenos em ETAs e ETEs.',
+      en: 'Poly Chlorine Silicon Oxide (POCS) treatment removing organic load, odor, and pathogens in ETAs and ETEs.'
     }
   },
   {
@@ -709,9 +709,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Analytical Control & Water Security for Utilities'
     },
     description: {
-      es: 'Ensayos de laboratorio, calibración de dosificación oxidante y soporte técnico de ingeniería química y biológica para reducir costos con reactivos y garantizar cumplimiento normativo sanitario.',
-      pt: 'Ensaios laboratoriais (Jar Test), calibração de dosagem oxidante e engenharia química/biológica para reduzir consumo de insumos e assegurar conformidade ambiental.',
-      en: 'Laboratory jar testing, oxidation dosing calibration, and chemical-biological engineering reducing reagent costs while ensuring strict regulatory compliance.'
+      es: 'Ensayos analíticos y dosificación oxidante que reducen insumos químicos y garantizan cumplimiento sanitario.',
+      pt: 'Ensaios analíticos (Jar Test) e dosagem oxidante que reduzem reagentes e asseguram conformidade sanitária.',
+      en: 'Analytical jar testing and oxidation dosing optimization reducing reagent costs and ensuring compliance.'
     }
   },
   {
@@ -730,9 +730,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'MBR Water Reuse Plant — Iguatemi Campinas Complex'
     },
     description: {
-      es: 'Estación productora de agua de reúso (EPAR) con biorreactores de membrana MBR que transforma efluentes tratados en agua de alta pureza para torres de enfriamiento, riego y servicios generales.',
-      pt: 'Estação produtora de água de reúso (EPAR) com biorreatores de membrana MBR que converte efluentes tratados em água de alta qualidade para torres de resfriamento e utilidades.',
-      en: 'MBR membrane bioreactor reclamation station converting treated effluent into high-purity reuse water for cooling towers, irrigation, and facility utilities.'
+      es: 'Planta EPAR con membranas MBR que convierte efluentes en agua de reúso para climatización y servicios.',
+      pt: 'Estação EPAR com membranas MBR que transforma esgoto tratado em água de reúso para climatização e utilidades.',
+      en: 'MBR membrane reclamation plant converting wastewater into high-purity reuse water for cooling and utilities.'
     }
   },
   {
@@ -751,9 +751,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Self-Funded On-Site Water & Sewage Utilities'
     },
     description: {
-      es: 'Financiamiento, ingeniería, construcción y operación integral de pozos profundos, plantas de potabilización y tratamiento de efluentes donde el cliente paga solo por metro cúbico tratado.',
-      pt: 'Financiamento, projeto, construção e operação contínua de poços profundos, ETAs e ETEs no modelo utilitário, em que o contratante remunera apenas o volume tratado.',
-      en: 'Full Capex financing, engineering, construction, and O&M of deep wells, potable water plants, and effluent stations billed strictly per treated cubic meter.'
+      es: 'Financiamiento, diseño, obra y operación de ETAs y ETEs on-site bajo tarifa por metro cúbico tratado.',
+      pt: 'Financiamento, projeto, obra e operação de ETAs e ETEs on-site com pagamento apenas por m³ tratado.',
+      en: 'Self-funded engineering, construction, and O&M of on-site water plants billed per treated cubic meter.'
     }
   },
   {
@@ -772,9 +772,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Electronic Security, IP CCTV & 24/7 Enterprise Monitoring'
     },
     description: {
-      es: 'Diseño e implantación de sistemas de seguridad electrónica, videovigilancia CFTV de alta definición, control de acceso perimetral y centros de monitoreo para obras, plantas e instalaciones críticas.',
-      pt: 'Projeto e implantação de segurança eletrônica, videomonitoramento CFTV de alta definição, controle de acesso perimetral e centrais para canteiros, plantas e sedes corporativas.',
-      en: 'Design and deployment of electronic security, high-definition IP CCTV surveillance, access control, and central monitoring for worksites and corporate facilities.'
+      es: 'Seguridad electrónica, videovigilancia CFTV IP, control de acceso y monitoreo 24/7 para obras y sedes.',
+      pt: 'Segurança eletrônica, CFTV IP em alta definição, controle de acesso e monitoramento 24/7 para obras e empresas.',
+      en: 'Electronic security, HD IP CCTV surveillance, access control, and 24/7 monitoring for worksites and offices.'
     }
   },
   {
@@ -793,9 +793,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Enterprise IT Infrastructure, Cisco/Fortinet & Custom Software'
     },
     description: {
-      es: 'Arquitectura completa de redes corporativas, firewall perimetral, ciberseguridad Kaspersky/Bitdefender, respaldo automatizado y desarrollo de software de gestión (Gire Mais, Agend+, ATEND+).',
-      pt: 'Arquitetura completa de redes corporativas, firewall perimetral, cibersegurança Kaspersky/Bitdefender, backup automatizado e sistemas de gestão (Gire Mais, Agend+, ATEND+).',
-      en: 'End-to-end corporate network architecture, perimeter firewalls, endpoint security, automated disaster recovery, and custom management software.'
+      es: 'Redes corporativas Cisco/Fortinet, ciberseguridad, respaldo en nube y software de gestión a medida.',
+      pt: 'Redes corporativas Cisco/Fortinet, cibersegurança, backup corporativo e sistemas de gestão sob medida.',
+      en: 'Enterprise Cisco/Fortinet networking, cybersecurity, cloud backup, and custom corporate management software.'
     }
   },
   {
@@ -814,9 +814,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Terminal Internacional del Sur — Port of Matarani (Tisur)'
     },
     description: {
-      es: 'Infraestructura portuaria multipropósito clave para el comercio exterior y la minería del sur peruano, integrada con las plataformas logísticas Ransa y Tramarsa en toda la costa del Pacífico.',
-      pt: 'Infraestrutura portuária multipropósito estratégica para o comércio exterior e mineração do sul peruano, integrada às plataformas logísticas Ransa e Tramarsa.',
-      en: 'Multipurpose deepwater port terminal serving southern Peru’s exports and mining supply chains alongside regional logistics leaders Ransa and Tramarsa.'
+      es: 'Terminal marítimo multipropósito en el sur peruano integrado con las redes logísticas Ransa y Tramarsa.',
+      pt: 'Terminal portuário multipropósito no sul peruano integrado às plataformas logísticas Ransa e Tramarsa.',
+      en: 'Multipurpose deepwater terminal in southern Peru integrated with Ransa and Tramarsa logistics networks.'
     }
   },
   {
@@ -835,9 +835,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Freight Logistics Corridors, Primax Energy & OxI Capacity'
     },
     description: {
-      es: 'Ecosistema multisectorial que articula suministro energético (Primax), agroindustria (Palmas, Caña Brava), consumo masivo (Alicorp) y solidez corporativa para estructurar inversiones de gran escala.',
-      pt: 'Ecossistema multissetorial integrando energia (Primax), agroindústria (Palmas, Caña Brava), bens de consumo (Alicorp) e solidez corporativa para grandes investimentos.',
-      en: 'Cross-sector platform combining Primax energy distribution, Palmas agribusiness, Alicorp manufacturing, and corporate strength for large-scale Peruvian investments.'
+      es: 'Red logística ferroviaria, suministro energético Primax y respaldo financiero para proyectos OxI en el Perú.',
+      pt: 'Malha logística ferroviária, energia Primax e lastro financeiro corporativo para projetos OxI no Peru.',
+      en: 'Freight rail corridors, Primax energy supply, and corporate backing for large-scale OxI projects in Peru.'
     }
   },
   {
@@ -856,9 +856,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Yura Cement Plant — Heavy Civil & Highway Material Supply'
     },
     description: {
-      es: 'Producción industrial de cementos de alta resistencia y concreto premezclado en el sur del Perú para respaldar carreteras, puentes, presas hidráulicas y edificaciones públicas de gran escala.',
-      pt: 'Produção industrial de cimentos de alta resistência e concreto no sul do Peru para sustentar rodovias, pontes, barragens hidráulicas e edificações públicas de grande porte.',
-      en: 'Industrial production of high-strength cement and concrete in southern Peru supporting highways, bridges, hydraulic structures, and large public buildings.'
+      es: 'Suministro estratégico de cemento y concreto de alta resistencia para carreteras, puentes y obras públicas.',
+      pt: 'Fornecimento estratégico de cimento e concreto de alta resistência para rodovias, pontes e obras públicas.',
+      en: 'High-strength cement and concrete supply supporting highways, bridges, and public civil works.'
     }
   },
   {
@@ -877,9 +877,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Soboce, Gloria, Coazúcar & Trupal Industrial Complexes'
     },
     description: {
-      es: 'Red industrial diversificada en siete países con plantas alimentarias automatizadas, cementeras, agroindustria sostenible y manufactura de empaques, preparada para alianzas estratégicas y OxI.',
-      pt: 'Rede industrial diversificada em sete países com plantas alimentícias automatizadas, cimenteiras, agroindústria sustentável e embalagens, apta para parcerias e OxI.',
-      en: 'Diversified industrial footprint across seven countries spanning cement, automated food processing, sustainable agribusiness, and packaging.'
+      es: 'Red industrial diversificada en 7 países con plantas cementeras, alimentarias y capacidad para alianzas OxI.',
+      pt: 'Rede industrial em 7 países com fábricas de cimento, alimentos e capacidade para parcerias OxI.',
+      en: 'Industrial network across 7 countries spanning cement, food plants, and OxI investment partnerships.'
     }
   },
   {
@@ -898,9 +898,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Begonias Tower, The Westin Lima & La Rambla (Urbanova / Intursa)'
     },
     description: {
-      es: 'Proyectos emblemáticos de arquitectura corporativa, hotelería cinco estrellas y centros comerciales de gran formato en Lima, ejecutados bajo los más exigentes estándares sísmicos y de sostenibilidad.',
-      pt: 'Empreendimentos emblemáticos de arquitetura corporativa, hotelaria cinco estrelas e centros comerciais em Lima, construídos sob rigorosos padrões sísmicos e ESG.',
-      en: 'Landmark corporate towers, five-star hospitality, and mixed-use commercial hubs in Lima delivered under strict seismic and sustainability benchmarks.'
+      es: 'Torres corporativas, hotelería 5 estrellas y centros comerciales líderes con alto estándar sísmico en Lima.',
+      pt: 'Torres corporativas, hotelaria cinco estrelas e shoppings líderes com alto padrão sísmico em Lima.',
+      en: 'Landmark corporate towers, five-star hospitality, and mixed-use commercial complexes in Lima.'
     }
   },
   {
@@ -919,9 +919,9 @@ window.PARTNER_PROJECTS_DATA = [
       en: 'Clínica Internacional Healthcare & Institutional Backing'
     },
     description: {
-      es: 'Infraestructura médica de alta complejidad junto a operaciones líderes en minería (Minsur/Marcobre), seguros (Rímac) y finanzas (BBVA Perú), consolidando capacidad técnica y financiera OxI.',
-      pt: 'Infraestrutura hospitalar de alta complexidade aliada à liderança em mineração (Minsur/Marcobre), seguros (Rímac) e finanças (BBVA Perú), ampliando a capacidade OxI.',
-      en: 'High-complexity hospital infrastructure alongside flagship mining (Minsur/Marcobre), insurance (Rímac), and banking (BBVA Perú) leadership.'
+      es: 'Red hospitalaria de alta complejidad combinada con respaldo minero, asegurador y bancario para proyectos OxI.',
+      pt: 'Rede hospitalar de alta complexidade somada a lastro em mineração, seguros e finanças para OxI.',
+      en: 'High-complexity hospital network paired with mining, insurance, and banking backing for OxI projects.'
     }
   }
 ];

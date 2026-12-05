@@ -233,6 +233,39 @@ ul, ol { padding: 0; list-style: none; }
   font-weight: 600;
 }
 
+.nav__link--gallery {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(194, 103, 59, 0.35);
+  background: rgba(194, 103, 59, 0.10);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.nav__link--gallery::after {
+  display: none;
+}
+
+.nav__link--gallery:hover,
+.nav__link--gallery.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.nav:not(.is-scrolled) .nav__link--gallery {
+  border-color: rgba(233, 194, 171, 0.45);
+  background: rgba(194, 103, 59, 0.22);
+  color: #ffffff;
+}
+
+.nav:not(.is-scrolled) .nav__link--gallery:hover,
+.nav:not(.is-scrolled) .nav__link--gallery.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
 .nav__actions {
   display: flex;
   align-items: center;
@@ -1560,9 +1593,9 @@ ul, ol { padding: 0; list-style: none; }
 /* ---------------------------------------------------------------- Modalidades + OxI */
 .modes-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin-bottom: 40px;
+  margin-bottom: 36px;
 }
 
 .mode-card {
@@ -2087,6 +2120,163 @@ ul, ol { padding: 0; list-style: none; }
   margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---------------------------------------------------------------- Gallery Tab, Compact Cards & Page Hero */
+.partner-card__count-pill {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.gallery-cta-banner {
+  margin-top: 32px;
+  padding: 24px 28px;
+  border-radius: var(--r-lg);
+  background: linear-gradient(135deg, rgba(18, 26, 33, 0.94), rgba(30, 42, 52, 0.90));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f3efe7;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: var(--shadow-md);
+}
+
+.gallery-cta-banner h3 {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.gallery-cta-banner p {
+  margin-top: 6px;
+  max-width: 62ch;
+  font-size: 15px;
+  color: rgba(243, 239, 231, 0.80);
+}
+
+.faq-compact {
+  margin-top: 28px;
+  display: grid;
+  gap: 12px;
+}
+
+.faq-compact__title {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.faq-compact .faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: calc(var(--nav-h) + 52px) 0 52px;
+  background: var(--dark);
+  color: #f3efe7;
+}
+
+.page-hero__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.page-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.42) contrast(1.05);
+}
+
+.page-hero__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(12, 18, 24, 0.84) 0%, rgba(18, 26, 33, 0.65) 55%, rgba(12, 18, 24, 0.88) 100%);
+}
+
+.page-hero__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero__glass {
+  background: rgba(12, 18, 24, 0.48);
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--r-lg);
+  padding: clamp(24px, 4vw, 38px);
+  display: grid;
+  gap: 14px;
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.28);
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(243, 239, 231, 0.72);
+}
+
+.breadcrumb a {
+  color: #e9c2ab;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.page-hero__glass h1 {
+  font-size: clamp(30px, 4.2vw, 48px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+
+.page-hero__lead {
+  max-width: 64ch;
+  font-size: 17px;
+  line-height: 1.5;
+  color: rgba(243, 239, 231, 0.86);
+}
+
+.page-hero__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer__nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 14px;
+  color: rgba(243, 239, 231, 0.78);
+}
+
+.footer__nav-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
 }
 
 /* ---------------------------------------------------------------- Animations & Reduced Motion */
