@@ -4,6 +4,8 @@
 
   let currentLang = (() => {
     try {
+      const urlLang = new URLSearchParams(window.location.search).get('lang');
+      if (urlLang && I18N[urlLang]) return urlLang;
       const saved = localStorage.getItem('gd_lang');
       return saved && I18N[saved] ? saved : 'es';
     } catch {
@@ -12,10 +14,16 @@
   })();
 
   let currentFilter = 'all';
+  let currentGalleryFilter = 'all';
+  let galleryExpanded = false;
   let currentServiceKey = 'vias';
   let modalPartnerId = null;
   let modalPhotoIdx = 0;
   let lastTriggerEl = null;
+  let statsAnimated = false;
+
+  const cardPhotoIdx = Object.fromEntries(PARTNERS.map(p => [p.id, 0]));
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -50,10 +58,19 @@
       btn.setAttribute('aria-pressed', String(btn.dataset.langBtn === currentLang));
     });
 
+    const backTop = $('#back-to-top');
+    if (backTop && dict.footer?.backToTop) {
+      backTop.setAttribute('aria-label', dict.footer.backToTop);
+      backTop.title = dict.footer.backToTop;
+    }
+
     renderHeroStrip();
+    renderMarquee();
     renderRows('#quienes-rows', dict.quienes.rows);
     renderStats();
     renderPartners();
+    renderGalleryFilters();
+    renderGallery();
     renderServices();
     renderRows('#capacidades-rows', dict.capacidades.rows);
     renderSteps();
@@ -100,16 +117,80 @@
     `).join('');
   }
 
+  function renderMarquee() {
+    const track = $('#logo-marquee-track');
+    if (!track) return;
+    const catLabels = t('partners.categories');
+    const buildItems = (dup) => PARTNERS.map(p => `
+      <a class="marquee-item ${dup ? 'marquee-item--dup' : ''}" href="#partner-${p.id}" data-jump-partner="${p.id}" ${dup ? 'tabindex="-1" aria-hidden="true"' : ''}>
+        <div class="marquee-item__logo" style="background:${escapeHtml(p.logoBg || '#ffffff')}">
+          <img src="${escapeHtml(p.logo)}" alt="${dup ? '' : 'Logo ' + escapeHtml(p.name)}" loading="lazy">
+        </div>
+        <div class="marquee-item__meta">
+          <strong>${escapeHtml(p.name)}</strong>
+          <span>${escapeHtml(catLabels[p.category] || p.category)}</span>
+        </div>
+      </a>
+    `).join('');
+    track.innerHTML = buildItems(false) + buildItems(true);
+  }
+
   function renderStats() {
     const box = $('#partners-stats');
     if (!box) return;
     const stats = t('partners.stats');
     box.innerHTML = stats.map(([num, label]) => `
       <div class="stat-card">
-        <span class="stat-card__num">${escapeHtml(num)}</span>
+        <span class="stat-card__num" data-count-target="${escapeHtml(num)}">${escapeHtml(num)}</span>
         <span class="stat-card__label">${escapeHtml(label)}</span>
       </div>
     `).join('');
+  }
+
+  function animateCounters() {
+    if (statsAnimated || reducedMotion) return;
+    statsAnimated = true;
+    $$('[data-count-target]').forEach(el => {
+      const targetStr = el.dataset.countTarget || '';
+      const m = targetStr.match(/^(\d+)(.*)$/);
+      if (!m) return;
+      const endVal = parseInt(m[1], 10);
+      const suffix = m[2] || '';
+      const start = performance.now();
+      const dur = 850;
+      const step = (now) => {
+        const p = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = `${Math.round(endVal * eased)}${suffix}`;
+        if (p < 1) requestAnimationFrame(step);
+        else el.textContent = targetStr;
+      };
+      requestAnimationFrame(step);
+    });
+  }
+
+  function setCardPhoto(partnerId, nextIdx) {
+    const p = PARTNERS.find(x => x.id === partnerId);
+    if (!p || !p.photos?.length) return;
+    const len = p.photos.length;
+    const idx = ((nextIdx % len) + len) % len;
+    cardPhotoIdx[partnerId] = idx;
+    const ph = p.photos[idx];
+
+    const imgEl = $(`[data-card-photo="${partnerId}"]`);
+    const capEl = $(`[data-card-caption="${partnerId}"]`);
+    const cntEl = $(`[data-card-counter="${partnerId}"]`);
+    if (imgEl) {
+      imgEl.style.opacity = '0.45';
+      imgEl.src = ph.src;
+      imgEl.alt = `${p.name} — ${ph.caption[currentLang] || ''}`;
+      requestAnimationFrame(() => { imgEl.style.opacity = '1'; });
+    }
+    if (capEl) capEl.textContent = ph.caption[currentLang] || '';
+    if (cntEl) cntEl.textContent = `${idx + 1} / ${len}`;
+    $$(`[data-card-thumb="${partnerId}"]`).forEach(btn => {
+      btn.classList.toggle('is-active', Number(btn.dataset.photoIdx) === idx);
+    });
   }
 
   function renderPartners() {
@@ -121,16 +202,24 @@
 
     const viewLabel = t('partners.viewProfile');
     const siteLabel = t('partners.visitSite');
+    const prevLabel = t('partners.prevPhoto');
+    const nextLabel = t('partners.nextPhoto');
     const catLabels = t('partners.categories');
 
     grid.innerHTML = list.map(p => {
       const photos = p.photos || [];
-      const firstPhoto = photos[0];
-      const logoClass = p.logoDarkBg ? 'partner-logo-box partner-logo-box--dark' : 'partner-logo-box';
+      const activeIdx = Math.min(cardPhotoIdx[p.id] || 0, Math.max(0, photos.length - 1));
+      const activePhoto = photos[activeIdx];
+      const logoClasses = [
+        'partner-logo-box',
+        p.logoDarkBg ? 'partner-logo-box--dark' : '',
+        p.logoScale === 'tall' ? 'partner-logo-box--tall' : ''
+      ].filter(Boolean).join(' ');
+
       const thumbsHtml = photos.length > 1 ? `
         <div class="partner-card__thumbs" aria-label="Fotos de ${escapeHtml(p.name)}">
           ${photos.map((ph, idx) => `
-            <button type="button" class="thumb-dot ${idx === 0 ? 'is-active' : ''}" data-card-thumb="${p.id}" data-photo-idx="${idx}" aria-label="${escapeHtml(p.name)} #${idx + 1}">
+            <button type="button" class="thumb-dot ${idx === activeIdx ? 'is-active' : ''}" data-card-thumb="${p.id}" data-photo-idx="${idx}" aria-label="${escapeHtml(p.name)} #${idx + 1}">
               <img src="${escapeHtml(ph.src)}" alt="" loading="lazy">
             </button>
           `).join('')}
@@ -139,16 +228,21 @@
 
       return `
         <article class="partner-card" id="partner-${p.id}">
-          <div class="partner-card__media">
-            <img class="partner-card__photo" data-card-photo="${p.id}" src="${escapeHtml(firstPhoto.src)}" alt="${escapeHtml(firstPhoto.caption[currentLang] || p.name)}" loading="lazy">
+          <div class="partner-card__media" data-card-stage="${p.id}">
+            <img class="partner-card__photo" data-card-photo="${p.id}" src="${escapeHtml(activePhoto.src)}" alt="${escapeHtml(p.name)} — ${escapeHtml(activePhoto.caption[currentLang] || '')}" loading="lazy">
+            <span class="partner-card__counter" data-card-counter="${p.id}">${activeIdx + 1} / ${photos.length}</span>
+            ${photos.length > 1 ? `
+              <button type="button" class="partner-card__nav partner-card__nav--prev" data-card-prev="${p.id}" aria-label="${escapeHtml(prevLabel)}">&#8249;</button>
+              <button type="button" class="partner-card__nav partner-card__nav--next" data-card-next="${p.id}" aria-label="${escapeHtml(nextLabel)}">&#8250;</button>
+            ` : ''}
             <div class="partner-card__media-overlay">
-              <p class="partner-card__caption" data-card-caption="${p.id}">${escapeHtml(firstPhoto.caption[currentLang] || '')}</p>
+              <p class="partner-card__caption" data-card-caption="${p.id}">${escapeHtml(activePhoto.caption[currentLang] || '')}</p>
               ${thumbsHtml}
             </div>
           </div>
           <div class="partner-card__body">
             <div class="partner-card__brand">
-              <div class="${logoClass}" style="background:${escapeHtml(p.logoBg || '#ffffff')}">
+              <div class="${logoClasses}" style="background:${escapeHtml(p.logoBg || '#ffffff')}">
                 <img src="${escapeHtml(p.logo)}" alt="Logo ${escapeHtml(p.name)}" loading="lazy">
               </div>
               <div class="partner-meta">
@@ -176,6 +270,63 @@
         </article>
       `;
     }).join('');
+  }
+
+  function renderGalleryFilters() {
+    const bar = $('#gallery-filters');
+    if (!bar) return;
+    const allBtn = `<button type="button" class="filter-btn" data-gallery-filter="all" aria-pressed="${currentGalleryFilter === 'all'}">${escapeHtml(t('partners.galleryAll'))}</button>`;
+    const partnerBtns = PARTNERS.map(p => `
+      <button type="button" class="filter-btn" data-gallery-filter="${p.id}" aria-pressed="${currentGalleryFilter === p.id}">
+        ${escapeHtml(p.name)} (${p.photos.length})
+      </button>
+    `).join('');
+    bar.innerHTML = allBtn + partnerBtns;
+  }
+
+  function getGalleryItems() {
+    if (currentGalleryFilter !== 'all') {
+      const p = PARTNERS.find(x => x.id === currentGalleryFilter);
+      if (!p) return [];
+      return p.photos.map((ph, idx) => ({ partner: p, photo: ph, idx }));
+    }
+    // Interleave photos round-robin across all 7 partners so compact view showcases every partner
+    const items = [];
+    const maxLen = Math.max(...PARTNERS.map(p => p.photos.length));
+    for (let i = 0; i < maxLen; i++) {
+      for (const p of PARTNERS) {
+        if (p.photos[i]) items.push({ partner: p, photo: p.photos[i], idx: i });
+      }
+    }
+    return items;
+  }
+
+  function renderGallery() {
+    const grid = $('#partner-gallery-grid');
+    const actions = $('#gallery-actions');
+    if (!grid || !actions) return;
+
+    const allItems = getGalleryItems();
+    const limit = currentGalleryFilter === 'all' && !galleryExpanded ? 12 : allItems.length;
+    const visible = allItems.slice(0, limit);
+
+    grid.innerHTML = visible.map(({ partner, photo, idx }) => `
+      <button type="button" class="gallery-tile" data-open-partner="${partner.id}" data-open-photo-idx="${idx}">
+        <img src="${escapeHtml(photo.src)}" alt="${escapeHtml(partner.name)} — ${escapeHtml(photo.caption[currentLang] || '')}" loading="lazy">
+        <span class="gallery-tile__badge">${escapeHtml(partner.name)}</span>
+        <span class="gallery-tile__caption">${escapeHtml(photo.caption[currentLang] || '')}</span>
+      </button>
+    `).join('');
+
+    if (currentGalleryFilter === 'all' && allItems.length > 12) {
+      actions.innerHTML = `
+        <button type="button" class="btn btn--secondary" id="gallery-toggle-btn">
+          ${escapeHtml(galleryExpanded ? t('partners.galleryShowLess') : t('partners.galleryShowAll'))}
+        </button>
+      `;
+    } else {
+      actions.innerHTML = '';
+    }
   }
 
   function renderServices() {
@@ -335,6 +486,7 @@
     const logoBox = $('#modal-logo-box');
     logoBox.style.background = p.logoBg || '#ffffff';
     logoBox.classList.toggle('partner-logo-box--dark', !!p.logoDarkBg);
+    logoBox.classList.toggle('partner-logo-box--tall', p.logoScale === 'tall');
     const logoImg = $('#modal-logo');
     logoImg.src = p.logo;
     logoImg.alt = `Logo ${p.name}`;
@@ -356,7 +508,7 @@
 
     const mainPhoto = $('#modal-photo');
     mainPhoto.src = ph.src;
-    mainPhoto.alt = ph.caption[currentLang] || p.name;
+    mainPhoto.alt = `${p.name} — ${ph.caption[currentLang] || ''}`;
     $('#modal-caption').textContent = `${modalPhotoIdx + 1}/${photos.length} — ${ph.caption[currentLang] || ''}`;
 
     $('#modal-thumbs').innerHTML = photos.map((item, idx) => `
@@ -378,7 +530,12 @@
         const nextLang = langBtn.dataset.langBtn;
         if (I18N[nextLang] && nextLang !== currentLang) {
           currentLang = nextLang;
-          try { localStorage.setItem('gd_lang', currentLang); } catch {}
+          try {
+            localStorage.setItem('gd_lang', currentLang);
+            const url = new URL(window.location.href);
+            url.searchParams.set('lang', currentLang);
+            window.history.replaceState({}, '', url);
+          } catch {}
           applyTranslations();
         }
         return;
@@ -394,31 +551,59 @@
         return;
       }
 
+      const galFilterBtn = e.target.closest('[data-gallery-filter]');
+      if (galFilterBtn) {
+        currentGalleryFilter = galFilterBtn.dataset.galleryFilter;
+        $$('#gallery-filters .filter-btn').forEach(b => {
+          b.setAttribute('aria-pressed', String(b.dataset.galleryFilter === currentGalleryFilter));
+        });
+        renderGallery();
+        return;
+      }
+
+      if (e.target.closest('#gallery-toggle-btn')) {
+        galleryExpanded = !galleryExpanded;
+        renderGallery();
+        return;
+      }
+
+      const prevCardBtn = e.target.closest('[data-card-prev]');
+      if (prevCardBtn) {
+        e.stopPropagation();
+        const id = prevCardBtn.dataset.cardPrev;
+        setCardPhoto(id, (cardPhotoIdx[id] || 0) - 1);
+        return;
+      }
+
+      const nextCardBtn = e.target.closest('[data-card-next]');
+      if (nextCardBtn) {
+        e.stopPropagation();
+        const id = nextCardBtn.dataset.cardNext;
+        setCardPhoto(id, (cardPhotoIdx[id] || 0) + 1);
+        return;
+      }
+
       const cardThumb = e.target.closest('[data-card-thumb]');
       if (cardThumb) {
-        const id = cardThumb.dataset.cardThumb;
-        const idx = Number(cardThumb.dataset.photoIdx);
-        const p = PARTNERS.find(x => x.id === id);
-        if (!p || !p.photos[idx]) return;
-        const imgEl = $(`[data-card-photo="${id}"]`);
-        const capEl = $(`[data-card-caption="${id}"]`);
-        if (imgEl) {
-          imgEl.src = p.photos[idx].src;
-          imgEl.alt = p.photos[idx].caption[currentLang] || p.name;
-        }
-        if (capEl) capEl.textContent = p.photos[idx].caption[currentLang] || '';
-        $$(`[data-card-thumb="${id}"]`).forEach(btn => {
-          btn.classList.toggle('is-active', Number(btn.dataset.photoIdx) === idx);
-        });
+        e.stopPropagation();
+        setCardPhoto(cardThumb.dataset.cardThumb, Number(cardThumb.dataset.photoIdx));
         return;
       }
 
       const openBtn = e.target.closest('[data-open-partner]');
       if (openBtn) {
         const id = openBtn.dataset.openPartner;
-        const activeThumb = $(`[data-card-thumb="${id}"].is-active`);
-        const idx = activeThumb ? Number(activeThumb.dataset.photoIdx) : 0;
+        const idx = openBtn.dataset.openPhotoIdx !== undefined
+          ? Number(openBtn.dataset.openPhotoIdx)
+          : (cardPhotoIdx[id] || 0);
         openPartnerModal(id, idx, openBtn);
+        return;
+      }
+
+      const cardStage = e.target.closest('[data-card-stage]');
+      if (cardStage && !e.target.closest('button')) {
+        const id = cardStage.dataset.cardStage;
+        openPartnerModal(id, cardPhotoIdx[id] || 0, cardStage);
         return;
       }
 
@@ -451,6 +636,17 @@
         closePartnerModal();
       }
     });
+
+    // Spotlight copper glow on partner cards
+    if (!reducedMotion) {
+      document.addEventListener('pointermove', e => {
+        const card = e.target.closest?.('.partner-card');
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      }, { passive: true });
+    }
 
     $('#modal-close').addEventListener('click', closePartnerModal);
     $('#modal-prev').addEventListener('click', () => {
@@ -513,6 +709,12 @@
       if (e.target.closest('a[href]')) toggleDrawer(false);
     });
 
+    // Back to top
+    const backTopBtn = $('#back-to-top');
+    backTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+    });
+
     // Contact form mailto
     $('#contact-form').addEventListener('submit', e => {
       e.preventDefault();
@@ -541,14 +743,29 @@
       form.reset();
     });
 
-    // Sticky nav shadow & active link scroll-spy
+    // Sticky nav shadow, scroll progress bar, hero parallax & active scroll-spy
     const navEl = $('#site-nav');
+    const progressEl = $('#scroll-progress');
+    const heroImg = $('#hero-bg-img');
     const navLinks = $$('.nav__links .nav__link');
     const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    let ticking = false;
 
-    function onScroll() {
-      navEl.classList.toggle('is-scrolled', window.scrollY > 24);
-      const y = window.scrollY + 130;
+    function updateScrollEffects() {
+      ticking = false;
+      const scrollY = window.scrollY;
+      const docMax = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.min(1, Math.max(0, scrollY / docMax));
+
+      navEl.classList.toggle('is-scrolled', scrollY > 24);
+      backTopBtn.classList.toggle('is-visible', scrollY > 560);
+      if (progressEl) progressEl.style.transform = `scaleX(${pct.toFixed(4)})`;
+
+      if (heroImg && !reducedMotion && window.innerWidth >= 768 && scrollY < 900) {
+        heroImg.style.setProperty('--hero-parallax', `${(scrollY * 0.16).toFixed(1)}px`);
+      }
+
+      const y = scrollY + 130;
       let activeId = null;
       for (const sec of sections) {
         if (sec.offsetTop <= y) activeId = sec.id;
@@ -557,15 +774,22 @@
         a.classList.toggle('is-active', a.getAttribute('href') === `#${activeId}`);
       });
     }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
 
-    // Subtle reveal animation
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateScrollEffects);
+      }
+    }, { passive: true });
+    updateScrollEffects();
+
+    // Subtle reveal animation & counter trigger
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(entries => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
             entry.target.classList.add('is-visible');
+            if (entry.target.id === 'partners-stats') animateCounters();
             io.unobserve(entry.target);
           }
         });

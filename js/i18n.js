@@ -1,7 +1,7 @@
 window.I18N_DATA = {
   es: {
-    metaTitle: 'Grupo Delgado — Grupo constructor y aliados estratégicos en el Perú',
-    metaDescription: 'Constructoras y aliados estratégicos de México, Brasil y Perú que licitan y ejecutan carreteras, agua y saneamiento, hospitales, escuelas y obras fluviales en el Perú, también por Obras por Impuestos (Ley 29230).',
+    metaTitle: 'Grupo Delgado — Grupo constructor, infraestructura y Obras por Impuestos en el Perú',
+    metaDescription: 'Constructoras y aliados estratégicos de México, Brasil y Perú (CYEL, Quantum, General Water, HighTech, Grupo Romero, Grupo Gloria y Grupo Breca) para carreteras, agua, hospitales y Obras por Impuestos (Ley 29230) en el Perú.',
     skip: 'Ir al contenido',
     nav: {
       group: 'El grupo',
@@ -18,7 +18,11 @@ window.I18N_DATA = {
       lead: 'Constructoras, empresas tecnológicas y grupos aliados de México, Brasil y Perú integrados para licitar y ejecutar obra pública y Obras por Impuestos (Ley 29230).',
       ctaPrimary: 'Conocer socios y aliados',
       ctaSecondary: 'Contactar al grupo',
-      stripLabel: 'Ecosistema de socios y aliados estratégicos:'
+      stripLabel: 'Ecosistema de socios y aliados estratégicos:',
+      scrollCue: 'Deslizar para explorar'
+    },
+    marquee: {
+      label: 'Red de socios y aliados estratégicos'
     },
     quienes: {
       title: 'Grupo Delgado hoy',
@@ -38,9 +42,9 @@ window.I18N_DATA = {
       lead: 'Empresas de infraestructura vial, saneamiento, ingeniería hidráulica, tecnología TI y grandes conglomerados peruanos que integran la capacidad técnica y financiera del grupo.',
       stats: [
         ['7', 'socios y aliados integrados'],
-        ['3', 'países de origen (Perú, Brasil y México)'],
-        ['+130', 'años de trayectoria en el ecosistema'],
-        ['360°', 'obra civil, agua, TI y financiamiento OxI']
+        ['39', 'fotos de proyectos y operaciones'],
+        ['3', 'países (Perú, Brasil y México)'],
+        ['360°', 'obra civil, agua, TI y OxI']
       ],
       filters: {
         all: 'Todos (7)',
@@ -58,6 +62,13 @@ window.I18N_DATA = {
       viewProfile: 'Ver fotos y resumen',
       visitSite: 'Sitio oficial',
       photosCount: '{n} fotos',
+      prevPhoto: 'Foto anterior',
+      nextPhoto: 'Siguiente foto',
+      galleryTitle: 'Galería expositora de proyectos',
+      galleryLead: 'Explore fotografías reales de carreteras, puentes, plantas de agua, infraestructura TI y complejos corporativos e industriales de nuestros socios.',
+      galleryAll: 'Todos (39)',
+      galleryShowAll: 'Ver todas las 39 fotos',
+      galleryShowLess: 'Mostrar vista compacta',
       modalHighlightsTitle: 'Especialidades clave',
       modalProjectsTitle: 'Proyectos y marcas de referencia',
       modalPrev: 'Foto anterior',
@@ -223,12 +234,13 @@ window.I18N_DATA = {
       notesText: '1. Cifras de adjudicación OxI reportadas por ProInversión (El Peruano, octubre de 2026). Marco legal: Ley N.º 32069 de Contrataciones Públicas, Ley N.º 29230 y D.S. N.º 038-2026-EF.',
       creditsSummary: 'Créditos fotográficos y marcas de socios',
       creditsIntro: 'Fotografías de obra civil vía Wikimedia Commons (CC0 / CC BY / dominio público) y fotografías institucionales oficiales de los socios y aliados presentados en este expositor.',
-      legal: '© 2026 Grupo Delgado · Sitio expositor institucional'
+      legal: '© 2026 Grupo Delgado · Sitio expositor institucional',
+      backToTop: 'Volver arriba'
     }
   },
   pt: {
-    metaTitle: 'Grupo Delgado — Grupo construtor e parceiros estratégicos no Peru',
-    metaDescription: 'Construtoras e parceiros estratégicos do México, Brasil e Peru integrados para licitar e executar rodovias, água e saneamento, hospitais, escolas e obras fluviais no Peru, inclusive via Obras por Impuestos.',
+    metaTitle: 'Grupo Delgado — Grupo construtor, infraestrutura e Obras por Impuestos no Peru',
+    metaDescription: 'Construtoras e parceiros estratégicos do México, Brasil e Peru (CYEL, Quantum, General Water, HighTech, Grupo Romero, Grupo Gloria e Grupo Breca) para rodovias, saneamento, hospitais e Obras por Impuestos no Peru.',
     skip: 'Ir para o conteúdo',
     nav: {
       group: 'O grupo',
@@ -245,7 +257,11 @@ window.I18N_DATA = {
       lead: 'Construtoras, empresas de tecnologia e grupos parceiros do México, Brasil e Peru integrados para licitar e executar obras públicas e Obras por Impuestos (Lei 29230).',
       ctaPrimary: 'Conhecer parceiros',
       ctaSecondary: 'Falar com o grupo',
-      stripLabel: 'Ecossistema de parceiros e aliados estratégicos:'
+      stripLabel: 'Ecossistema de parceiros e aliados estratégicos:',
+      scrollCue: 'Role para explorar'
+    },
+    marquee: {
+      label: 'Rede de parceiros e aliados estratégicos'
     },
     quienes: {
       title: 'Grupo Delgado hoje',
@@ -265,9 +281,9 @@ window.I18N_DATA = {
       lead: 'Empresas de infraestrutura viária, água e saneamento, engenharia química, tecnologia de TI e grandes conglomerados peruanos que sustentam a capacidade técnica e financeira do grupo.',
       stats: [
         ['7', 'parceiros e aliados integrados'],
-        ['3', 'países de origem (Peru, Brasil e México)'],
-        ['+130', 'anos de história somada no ecossistema'],
-        ['360°', 'obra civil, água, TI e financiamento OxI']
+        ['39', 'fotos de projetos e operações'],
+        ['3', 'países (Peru, Brasil e México)'],
+        ['360°', 'obra civil, água, TI e OxI']
       ],
       filters: {
         all: 'Todos (7)',
@@ -285,6 +301,13 @@ window.I18N_DATA = {
       viewProfile: 'Ver fotos e resumo',
       visitSite: 'Site oficial',
       photosCount: '{n} fotos',
+      prevPhoto: 'Foto anterior',
+      nextPhoto: 'Próxima foto',
+      galleryTitle: 'Galeria expositora de projetos',
+      galleryLead: 'Explore registros reais de rodovias, pontes, estações de tratamento de água, infraestrutura de TI e complexos industriais e corporativos dos nossos parceiros.',
+      galleryAll: 'Todos (39)',
+      galleryShowAll: 'Ver todas as 39 fotos',
+      galleryShowLess: 'Mostrar menos fotos',
       modalHighlightsTitle: 'Especialidades principais',
       modalProjectsTitle: 'Projetos e empresas de referência',
       modalPrev: 'Foto anterior',
@@ -450,12 +473,13 @@ window.I18N_DATA = {
       notesText: '1. Números de adjudicação OxI divulgados pela ProInversión (El Peruano, outubro de 2026). Marco legal: Lei nº 32069, Lei nº 29230 e D.S. nº 038-2026-EF.',
       creditsSummary: 'Créditos fotográficos e marcas dos parceiros',
       creditsIntro: 'Fotografias de obras civis via Wikimedia Commons (CC0 / CC BY / domínio público) e registros institucionais oficiais das empresas parceiras exibidas nesta vitrine.',
-      legal: '© 2026 Grupo Delgado · Site expositor institucional'
+      legal: '© 2026 Grupo Delgado · Site expositor institucional',
+      backToTop: 'Voltar ao topo'
     }
   },
   en: {
-    metaTitle: 'Grupo Delgado — Construction Group & Strategic Partners in Peru',
-    metaDescription: 'Construction firms, water & IT specialists, and corporate groups from Mexico, Brazil, and Peru delivering highways, sanitation, hospitals, schools, and Obras por Impuestos projects in Peru.',
+    metaTitle: 'Grupo Delgado — Construction Group, Infrastructure & Obras por Impuestos in Peru',
+    metaDescription: 'Construction contractors and strategic partners from Mexico, Brazil, and Peru (CYEL, Quantum, General Water, HighTech, Grupo Romero, Grupo Gloria & Grupo Breca) delivering highways, water, hospitals & OxI in Peru.',
     skip: 'Skip to content',
     nav: {
       group: 'The Group',
@@ -472,7 +496,11 @@ window.I18N_DATA = {
       lead: 'Contractors, water & IT specialists, and corporate conglomerates from Mexico, Brazil, and Peru aligned to bid and deliver public works and Obras por Impuestos (Law 29230).',
       ctaPrimary: 'Explore partners',
       ctaSecondary: 'Contact the Group',
-      stripLabel: 'Strategic partner & corporate alliance ecosystem:'
+      stripLabel: 'Strategic partner & corporate alliance ecosystem:',
+      scrollCue: 'Scroll to explore'
+    },
+    marquee: {
+      label: 'Strategic partners and corporate alliance network'
     },
     quienes: {
       title: 'Grupo Delgado today',
@@ -492,9 +520,9 @@ window.I18N_DATA = {
       lead: 'Civil infrastructure contractors, advanced water treatment specialists, enterprise IT engineering, and flagship Peruvian conglomerates backing the group.',
       stats: [
         ['7', 'integrated partners & allies'],
+        ['39', 'project & operation photos'],
         ['3', 'countries (Peru, Brazil & Mexico)'],
-        ['130+', 'years of combined institutional heritage'],
-        ['360°', 'civil works, water, IT & OxI financing']
+        ['360°', 'civil works, water, IT & OxI']
       ],
       filters: {
         all: 'All (7)',
@@ -512,6 +540,13 @@ window.I18N_DATA = {
       viewProfile: 'Photos & summary',
       visitSite: 'Official site',
       photosCount: '{n} photos',
+      prevPhoto: 'Previous photo',
+      nextPhoto: 'Next photo',
+      galleryTitle: 'Partner project photo showcase',
+      galleryLead: 'Browse real-world highways, bridges, water reclamation plants, IT infrastructure, and industrial complexes across our partner network.',
+      galleryAll: 'All (39)',
+      galleryShowAll: 'Show all 39 photos',
+      galleryShowLess: 'Show compact view',
       modalHighlightsTitle: 'Core capabilities',
       modalProjectsTitle: 'Reference projects & operating brands',
       modalPrev: 'Previous photo',
@@ -677,7 +712,8 @@ window.I18N_DATA = {
       notesText: '1. OxI award figures cited by ProInversión (El Peruano, Oct 2026). Legal framework: Public Procurement Law 32069, Law 29230, and D.S. 038-2026-EF.',
       creditsSummary: 'Photo & partner brand credits',
       creditsIntro: 'Civil construction photography via Wikimedia Commons (CC0 / CC BY / public domain) alongside official corporate imagery from our featured partners.',
-      legal: '© 2026 Grupo Delgado · Institutional Showcase'
+      legal: '© 2026 Grupo Delgado · Institutional Showcase',
+      backToTop: 'Back to top'
     }
   }
 };

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mlino471-lgtm.github.io/GrupoDelgado/sitemap.xml

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mlino471-lgtm.github.io/GrupoDelgado/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mlino471-lgtm.github.io/GrupoDelgado/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mlino471-lgtm.github.io/GrupoDelgado/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mlino471-lgtm.github.io/GrupoDelgado/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mlino471-lgtm.github.io/GrupoDelgado/"/>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/obras/hero.webp</image:loc>
+      <image:title>Grupo Delgado — Infraestructura y Obra Pública en el Perú</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/cyel/proj-1.jpg</image:loc>
+      <image:title>CYEL — Complejo vial e infraestructura carretera</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/quantum/proj-1.jpg</image:loc>
+      <image:title>Quantum — Oxidación avanzada para tratamiento de aguas y efluentes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/general-water/proj-1.jpg</image:loc>
+      <image:title>General Water — Sistema de reúso MBR en Iguatemi Campinas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/hightech/proj-2.jpg</image:loc>
+      <image:title>HighTech Solutions — Infraestructura de redes y CFTV empresarial</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-romero/proj-1.jpg</image:loc>
+      <image:title>Grupo Romero — Terminal Internacional del Sur (Puerto de Matarani)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-gloria/proj-4.jpg</image:loc>
+      <image:title>Grupo Gloria — Planta Cementera Yura en Arequipa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlino471-lgtm.github.io/GrupoDelgado/assets/partners/grupo-breca/proj-1.jpg</image:loc>
+      <image:title>Grupo Breca — Complejo Begonias y The Westin Lima (Urbanova / Intursa)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mlino471-lgtm.github.io/GrupoDelgado/?lang=pt</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mlino471-lgtm.github.io/GrupoDelgado/?lang=en</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

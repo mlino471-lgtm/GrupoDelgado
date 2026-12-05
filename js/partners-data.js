@@ -63,6 +63,30 @@ window.PARTNERS_DATA = [
           pt: 'Viaduto elevado e distribuidor de tráfego urbano',
           en: 'Elevated viaduct and urban traffic distributor'
         }
+      },
+      {
+        src: 'assets/partners/cyel/proj-4.jpg',
+        caption: {
+          es: 'Entronque carretero de múltiples niveles con señalización integral',
+          pt: 'Trevo rodoviário de múltiplos níveis com sinalização completa',
+          en: 'Multi-level highway interchange with full signage'
+        }
+      },
+      {
+        src: 'assets/partners/cyel/proj-5.jpg',
+        caption: {
+          es: 'Libramiento carretero de gran extensión para transporte de carga',
+          pt: 'Rodoanel rodoviário de grande extensão para transporte pesado',
+          en: 'Heavy-freight bypass highway corridor'
+        }
+      },
+      {
+        src: 'assets/partners/cyel/proj-6.jpg',
+        caption: {
+          es: 'Distribuidor vial metropolitano y pasos a desnivel',
+          pt: 'Distribuidor viário metropolitano e passagens em desnível',
+          en: 'Metropolitan road distributor and grade-separated overpasses'
+        }
       }
     ]
   },
@@ -126,6 +150,22 @@ window.PARTNERS_DATA = [
           es: 'Laguna de oxidación para estabilización biológica y seguridad hídrica',
           pt: 'Lagoa de oxidação para estabilização biológica e segurança hídrica',
           en: 'Oxidation stabilization lagoon for municipal water safety'
+        }
+      },
+      {
+        src: 'assets/partners/quantum/proj-4.jpg',
+        caption: {
+          es: 'Infraestructura moderna de planta de tratamiento y clarificación hídrica',
+          pt: 'Infraestrutura moderna de estação de tratamento e clarificação hídrica',
+          en: 'Modern water treatment and clarification plant infrastructure'
+        }
+      },
+      {
+        src: 'assets/partners/quantum/proj-5.jpg',
+        caption: {
+          es: 'Pruebas químicas de jarra (Jar Test) y control de dosificación oxidante',
+          pt: 'Ensaios químicos de jarro (Jar Test) e controle de dosagem oxidante',
+          en: 'Water quality jar testing and oxidation dosage validation'
         }
       }
     ]
@@ -191,6 +231,30 @@ window.PARTNERS_DATA = [
           pt: 'Sistema de captação por poços profundos e tratamento de água potável (ETA)',
           en: 'Deep well extraction and potable water treatment plant'
         }
+      },
+      {
+        src: 'assets/partners/general-water/proj-4.jpg',
+        caption: {
+          es: 'Estación automatizada de tratamiento de agua potable de uso corporativo',
+          pt: 'Estação automatizada de tratamento de água potável corporativa',
+          en: 'Automated potable water treatment plant for large complexes'
+        }
+      },
+      {
+        src: 'assets/partners/general-water/proj-5.jpg',
+        caption: {
+          es: 'Planta EPAR de producción de agua de reúso mediante filtración avanzada',
+          pt: 'Estação EPAR de produção de água de reúso com filtração avançada',
+          en: 'EPAR water reclamation plant with membrane filtration'
+        }
+      },
+      {
+        src: 'assets/partners/general-water/proj-6.jpg',
+        caption: {
+          es: 'Circuito cerrado de economía circular del agua para torres y servicios',
+          pt: 'Circuito fechado de economia circular da água para torres e serviços',
+          en: 'Closed-loop circular water system for cooling and utilities'
+        }
       }
     ]
   },
@@ -204,6 +268,7 @@ window.PARTNERS_DATA = [
     logo: 'assets/partners/hightech/logo.jpg',
     logoDarkBg: true,
     logoBg: '#000000',
+    logoScale: 'tall',
     summary: {
       es: 'Especialista en desarrollo de sistemas a medida, consultoría TI corporativa, redes Cisco/Fortinet, ciberseguridad, respaldo en nube y plataformas de gestión para operaciones de campo.',
       pt: 'Especialista em sistemas e portais sob medida, consultoria de TI corporativa, redes Cisco/Fortinet, cibersegurança, backup Veeam/Acronis e softwares de gestão (Gire Mais, Agend+, ATEND+).',
@@ -254,6 +319,30 @@ window.PARTNERS_DATA = [
           es: 'Protección perimetral, ciberseguridad y respaldo corporativo',
           pt: 'Segurança da informação, proteção de endpoints e backup corporativo',
           en: 'Information security, endpoint protection, and backup systems'
+        }
+      },
+      {
+        src: 'assets/partners/hightech/proj-4.jpg',
+        caption: {
+          es: 'Soporte técnico preventivo y mantenimiento de infraestructura TI',
+          pt: 'Suporte técnico preventivo e manutenção de servidores e estações',
+          en: 'Preventive technical support and IT infrastructure maintenance'
+        }
+      },
+      {
+        src: 'assets/partners/hightech/proj-5.jpg',
+        caption: {
+          es: 'Actualización de hardware de alto rendimiento y servidores corporativos',
+          pt: 'Upgrade de infraestrutura, armazenamento SSD e servidores corporativos',
+          en: 'Enterprise hardware upgrades and server modernization'
+        }
+      },
+      {
+        src: 'assets/partners/hightech/proj-6.jpg',
+        caption: {
+          es: 'Plataformas de gestión empresarial y consultoría en equipamiento TI',
+          pt: 'Sistemas corporativos de gestão e consultoria em aquisição de TI',
+          en: 'Enterprise management software and IT procurement advisory'
         }
       }
     ]
@@ -310,6 +399,30 @@ window.PARTNERS_DATA = [
           es: 'Distrito financiero de San Isidro, Lima — polo corporativo en el Perú',
           pt: 'Centro financeiro de San Isidro, Lima — polo corporativo no Peru',
           en: 'San Isidro financial district, Lima — corporate headquarters hub'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-romero/proj-3.jpg',
+        caption: {
+          es: 'Infraestructura financiera BCP / Credicorp en Lima, Perú',
+          pt: 'Infraestrutura financeira BCP / Credicorp em Lima, Peru',
+          en: 'BCP / Credicorp financial infrastructure in Lima, Peru'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-romero/proj-4.jpg',
+        caption: {
+          es: 'Red de estaciones de energía y combustibles Primax en la región',
+          pt: 'Rede de postos e infraestrutura de energia Primax na região',
+          en: 'Primax regional fuel and energy station network'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-romero/proj-5.jpg',
+        caption: {
+          es: 'Corredor logístico ferroviario entre Matarani y La Joya (sur del Perú)',
+          pt: 'Corredor logístico ferroviário entre Matarani e La Joya (sul do Peru)',
+          en: 'Southern Peru rail freight corridor linking Matarani Port and La Joya'
         }
       }
     ]
@@ -375,6 +488,30 @@ window.PARTNERS_DATA = [
           pt: 'Linha automatizada de produção de papelão e embalagens industriais (Trupal)',
           en: 'Automated corrugated packaging manufacturing line (Trupal)'
         }
+      },
+      {
+        src: 'assets/partners/grupo-gloria/proj-4.jpg',
+        caption: {
+          es: 'Planta cementera Yura en Arequipa — abastecimiento de cemento para obra civil',
+          pt: 'Fábrica de cimento Yura em Arequipa — fornecimento para grandes obras civis',
+          en: 'Yura cement plant in Arequipa supplying major civil engineering works'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-gloria/proj-5.jpg',
+        caption: {
+          es: 'Complejo industrial cementero Soboce en operación nocturna (división construcción)',
+          pt: 'Complexo industrial cimenteiro Soboce em operação noturna (divisão construção)',
+          en: 'Soboce cement manufacturing complex in evening operation'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-gloria/proj-6.jpg',
+        caption: {
+          es: 'Complejo industrial Yura al atardecer en el corredor sur peruano',
+          pt: 'Complexo industrial Yura ao entardecer no corredor sul peruano',
+          en: 'Yura industrial plant at dusk in southern Peru'
+        }
       }
     ]
   },
@@ -438,6 +575,22 @@ window.PARTNERS_DATA = [
           es: 'Sede de Clínica Internacional en Lima — infraestructura médica de alta complejidad',
           pt: 'Sede da Clínica Internacional em Lima — infraestrutura hospitalar de alta complexidade',
           en: 'Clínica Internacional medical center in Lima, Peru'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-breca/proj-4.jpg',
+        caption: {
+          es: 'Sede corporativa BBVA Perú en San Isidro — alianza financiera del grupo',
+          pt: 'Sede corporativa BBVA Perú em San Isidro — aliança financeira do grupo',
+          en: 'BBVA Perú corporate tower in San Isidro, Lima'
+        }
+      },
+      {
+        src: 'assets/partners/grupo-breca/proj-5.jpg',
+        caption: {
+          es: 'Torre The Westin Lima Hotel & Convention Center (Intursa — San Isidro)',
+          pt: 'Torre The Westin Lima Hotel & Convention Center (Intursa — San Isidro)',
+          en: 'The Westin Lima Hotel & Convention Center tower in San Isidro'
         }
       }
     ]

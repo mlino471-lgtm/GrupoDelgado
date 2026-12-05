@@ -1,0 +1,21 @@
+{
+  "name": "Grupo Delgado — Infraestructura y Aliados Estratégicos",
+  "short_name": "Grupo Delgado",
+  "description": "Grupo constructor y ecosistema de aliados estratégicos para obra pública y Obras por Impuestos en el Perú.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3efe7",
+  "theme_color": "#121a21",
+  "icons": [
+    {
+      "src": "assets/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/brand/crest.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    }
+  ]
+}
