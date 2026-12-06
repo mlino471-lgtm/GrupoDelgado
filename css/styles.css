@@ -1896,6 +1896,28 @@ ul, ol { padding: 0; list-style: none; }
   color: var(--dark-muted);
 }
 
+.footer__legal-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.footer__sep {
+  opacity: 0.45;
+}
+
+.footer__dev a {
+  color: #e9c2ab;
+  font-weight: 600;
+  transition: color 180ms var(--ease);
+}
+
+.footer__dev a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
 /* ---------------------------------------------------------------- Back to Top */
 .back-to-top {
   position: fixed;

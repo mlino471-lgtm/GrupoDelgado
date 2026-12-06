@@ -235,6 +235,7 @@ window.I18N_DATA = {
       creditsSummary: 'Créditos fotográficos y socios',
       creditsIntro: 'Fotografías de obra civil vía Wikimedia Commons (CC0 / CC BY / dominio público) e imágenes institucionales de CYEL, Quantum, General Water, HighTech Solutions, Grupo Romero, Grupo Gloria y Grupo Breca.',
       legal: '© 2026 Grupo Delgado · Expositor institucional',
+      createdBy: 'Creado por',
       backToTop: 'Volver arriba'
     }
   },
@@ -474,6 +475,7 @@ window.I18N_DATA = {
       creditsSummary: 'Créditos fotográficos e parceiros',
       creditsIntro: 'Fotografias de obras via Wikimedia Commons (CC0 / CC BY / domínio público) e registros institucionais de CYEL, Quantum, General Water, HighTech Solutions, Grupo Romero, Grupo Gloria e Grupo Breca.',
       legal: '© 2026 Grupo Delgado · Expositor institucional',
+      createdBy: 'Criado por',
       backToTop: 'Voltar ao topo'
     }
   },
@@ -713,6 +715,7 @@ window.I18N_DATA = {
       creditsSummary: 'Photo & partner credits',
       creditsIntro: 'Civil engineering photography via Wikimedia Commons (CC0 / CC BY / public domain) alongside official partner imagery from CYEL, Quantum, General Water, HighTech Solutions, Grupo Romero, Grupo Gloria & Grupo Breca.',
       legal: '© 2026 Grupo Delgado · Institutional Showcase',
+      createdBy: 'Created by',
       backToTop: 'Back to top'
     }
   }
